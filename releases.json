@@ -1,0 +1,2321 @@
+[
+ {
+  "label": "crocus",
+  "num": "104",
+  "artist": "Alone JC",
+  "title": "These Moments",
+  "date": "2026-12-11",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3GTeMFaXswdjq82QZZaozG",
+   "beatport": "https://www.beatport.com/release/these-moments/7647002",
+   "apple": "https://music.apple.com/us/album/6826845530",
+   "itunes": "https://music.apple.com/us/album/6826845530?app=itunes",
+   "soundcloud": "https://soundcloud.com/alone-jc/these-moments-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lw4i0nZmZOy8SMKuF8un-0AKMbv5AuasE",
+   "youtube": "https://youtu.be/iBpSe-ollX0",
+   "deezer": "https://www.deezer.com/album/1130360951"
+  },
+  "fallback": "https://lnk.to/crocus104"
+ },
+ {
+  "label": "crocus",
+  "num": "103",
+  "artist": "Artstorm",
+  "title": "Bacilando",
+  "date": "2026-12-04",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7isyKjuPpQLSYWCgKydNR5",
+   "beatport": "https://www.beatport.com/release/bacilando/7624582",
+   "apple": "https://music.apple.com/us/album/6824640389",
+   "itunes": "https://music.apple.com/us/album/6824640389?app=itunes",
+   "soundcloud": "https://soundcloud.com/artstorm-music/bacilando",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k3PYd_iNIFqJ3gBQUk9Hoypu2VVyuovVc",
+   "youtube": "https://youtu.be/yO4qUjpbCvQ",
+   "deezer": "https://www.deezer.com/album/1125633232"
+  },
+  "fallback": "https://lnk.to/crocus103"
+ },
+ {
+  "label": "crocus",
+  "num": "102",
+  "artist": "SaxBeatz",
+  "title": "We Are Free",
+  "date": "2026-11-27",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0yU5pQdrR8ujGeiwjF95Uc",
+   "beatport": "https://www.beatport.com/release/we-are-free/7590861",
+   "apple": "https://music.apple.com/us/album/6820722413",
+   "itunes": "https://music.apple.com/us/album/6820722413?app=itunes",
+   "soundcloud": "https://soundcloud.com/saxbeatz/we-are-free-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kBTsJ905xP-yme8-WNEsZza5Gg8hSD6w8",
+   "youtube": "https://youtu.be/XFipPxdZ3GE",
+   "deezer": "https://www.deezer.com/album/1117242592"
+  },
+  "fallback": "https://lnk.to/crocus102"
+ },
+ {
+  "label": "crocus",
+  "num": "101",
+  "artist": "mohse",
+  "title": "Liquid",
+  "date": "2026-11-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7ef0XXPljhAg6Q6sJDJcXw",
+   "beatport": "https://www.beatport.com/release/liquid/7602788",
+   "apple": "https://music.apple.com/us/album/6822363744",
+   "itunes": "https://music.apple.com/us/album/6822363744?app=itunes",
+   "soundcloud": "https://soundcloud.com/user-769971576/liquid",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mFbKjaFnu7OWOY9DJHix_t53AGBYFPP2c",
+   "youtube": "https://youtu.be/aQqHq1exkIY",
+   "deezer": "https://www.deezer.com/album/1120468082"
+  },
+  "fallback": "https://lnk.to/crocus101"
+ },
+ {
+  "label": "protea",
+  "num": "013",
+  "artist": "WÆVEN, Ritaro, Gribi",
+  "title": "Daybreak",
+  "date": "2026-11-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0LKtSLwcI6eTrBJgEImtW2",
+   "beatport": "https://www.beatport.com/release/daybreak/7655822",
+   "apple": "https://music.apple.com/us/album/6827717624",
+   "itunes": "https://music.apple.com/us/album/6827717624?app=itunes",
+   "soundcloud": "https://soundcloud.com/waeven/daybreak",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lqAolDCIg8VplSpHnVqxktLeEEmp3IGTo",
+   "youtube": "https://youtu.be/nY24gLsUaJA",
+   "deezer": "https://www.deezer.com/album/1132246201"
+  },
+  "fallback": "https://lnk.to/protea013"
+ },
+ {
+  "label": "crocus",
+  "num": "100",
+  "artist": "Matthew Vertino",
+  "title": "Gravity",
+  "date": "2026-11-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/09mN2BV2dO5ki1kyhUJDOP",
+   "beatport": "https://www.beatport.com/release/gravity/7616309",
+   "apple": "https://music.apple.com/us/album/6822364134",
+   "itunes": "https://music.apple.com/us/album/6822364134?app=itunes",
+   "soundcloud": "https://soundcloud.com/matthewvertino-music/gravity",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mWpvm_WBVW8hOnj84xNen9JywvmIP8GYc",
+   "youtube": "https://youtu.be/PnlYiCXHVK0",
+   "deezer": "https://www.deezer.com/album/1120468072"
+  },
+  "fallback": "https://lnk.to/crocus100"
+ },
+ {
+  "label": "protea",
+  "num": "012",
+  "artist": "Gokhan Aydogmus, Pinar Aydogmus",
+  "title": "Take Me Deeper",
+  "date": "2026-11-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6wSETRu30fBOrofSLCkwdT",
+   "beatport": "https://www.beatport.com/release/take-me-deeper/7616310",
+   "apple": "https://music.apple.com/us/album/6822483816",
+   "itunes": "https://music.apple.com/us/album/6822483816?app=itunes",
+   "soundcloud": "https://soundcloud.com/gokhanaydogmus-sc/take-me-deeper-original-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lIlZjCQpVAfqq4lDKMl06ECU2f6yWL6E0",
+   "youtube": "https://youtu.be/aGUhVsafCmE",
+   "deezer": "https://www.deezer.com/album/1120785232"
+  },
+  "fallback": "https://lnk.to/protea012"
+ },
+ {
+  "label": "crocus",
+  "num": "099",
+  "artist": "Fatih Gecer",
+  "title": "Black Sea Signal",
+  "date": "2026-11-06",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/47bVRHwkqBj2icPf2GM29W",
+   "beatport": "https://www.beatport.com/release/black-sea-signal/7597949",
+   "apple": "https://music.apple.com/us/album/6821885987",
+   "itunes": "https://music.apple.com/us/album/6821885987?app=itunes",
+   "soundcloud": "https://soundcloud.com/fatihgecer-music/black-sea-signal-original-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8XsS59dQfvKEgrROFYSSYtozAni62NXU",
+   "youtube": "https://youtu.be/CFQYthSAET0",
+   "deezer": "https://www.deezer.com/album/1119456552"
+  },
+  "fallback": "https://lnk.to/crocus099"
+ },
+ {
+  "label": "protea",
+  "num": "011",
+  "artist": "HÆNIX",
+  "title": "Heart in Drive",
+  "date": "2026-11-06",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2BdiyTBf2F0g6fwBOGg1HB",
+   "beatport": "https://www.beatport.com/release/heart-in-drive/7616260",
+   "apple": "https://music.apple.com/us/album/6822364708",
+   "itunes": "https://music.apple.com/us/album/6822364708?app=itunes",
+   "soundcloud": "https://soundcloud.com/main-nn/heart-in-drive-2",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kZektBRv6F3aqpDnA5gM0PMkm-GU6dbPo",
+   "youtube": "https://youtu.be/RbDIYJntGJc",
+   "deezer": "https://www.deezer.com/album/1120471312"
+  },
+  "fallback": "https://lnk.to/protea011"
+ },
+ {
+  "label": "crocus",
+  "num": "098",
+  "artist": "HIGHJACKS",
+  "title": "Sunlight",
+  "date": "2026-10-30",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2NsXr2Y1JQEsRwG85w19sX",
+   "beatport": "https://www.beatport.com/release/sunlight/7590619",
+   "apple": "https://music.apple.com/us/album/6820724849",
+   "itunes": "https://music.apple.com/us/album/6820724849?app=itunes",
+   "soundcloud": "https://soundcloud.com/highjacks/sunlight",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nOzksBKgUNLk1nqzeOz-r3PXLtcxbYb9E",
+   "youtube": "https://youtu.be/yJxfI5agcjQ",
+   "deezer": "https://www.deezer.com/album/1117248252"
+  },
+  "fallback": "https://lnk.to/crocus098"
+ },
+ {
+  "label": "protea",
+  "num": "010",
+  "artist": "Jack Freax",
+  "title": "I’ll Be Yours",
+  "date": "2026-10-30",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7fxccKgxnOOmi6wRebBuHe",
+   "beatport": "https://www.beatport.com/release/i-ll-be-yours/7616266",
+   "apple": "https://music.apple.com/us/album/6821654378",
+   "itunes": "https://music.apple.com/us/album/6821654378?app=itunes",
+   "soundcloud": "https://soundcloud.com/freax-music-972502826/i-ll-be-yours-original-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lmQdBSZkAMDaxd7niboD4uqEHxerx9ATY",
+   "youtube": "https://youtu.be/0mNPz0U0FHA",
+   "deezer": "https://www.deezer.com/album/1119015382"
+  },
+  "fallback": "https://lnk.to/protea010"
+ },
+ {
+  "label": "crocus",
+  "num": "097",
+  "artist": "Tyban, &Leil",
+  "title": "Layali",
+  "date": "2026-10-23",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2emZ6lDtia3AxGS77H5M7q",
+   "beatport": "https://www.beatport.com/release/layali/7564155",
+   "soundcloud": "https://soundcloud.com/tybanmusic/layali",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nDh4yBfVD0oBaGeS5-NI7pMXcVtPAZ5ac",
+   "youtube": "https://youtu.be/SDyZ39HxFWA",
+   "deezer": "https://www.deezer.com/album/1111137272"
+  },
+  "fallback": "https://lnk.to/crocus097"
+ },
+ {
+  "label": "protea",
+  "num": "009",
+  "artist": "Stefan Thomas, Phisco Jay",
+  "title": "I Wanna Be Yours",
+  "date": "2026-10-23",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/4ZwkD8IHyAFo7yYUQk57Q6",
+   "beatport": "https://www.beatport.com/release/i-wanna-be-yours/7543192",
+   "apple": "https://music.apple.com/us/album/6817001528",
+   "itunes": "https://music.apple.com/us/album/6817001528?app=itunes",
+   "soundcloud": "https://soundcloud.com/djstefanthomas/i-wanna-be-yours",
+   "youtube": "https://youtu.be/m-q_6aXJ59U",
+   "deezer": "https://www.deezer.com/album/1108468492"
+  },
+  "fallback": "https://lnk.to/protea009"
+ },
+ {
+  "label": "protea",
+  "num": "008",
+  "artist": "Rolaway",
+  "title": "Corporis Claustra",
+  "date": "2026-10-16",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3GLqDojqNJuNHpy6IsCqb3",
+   "beatport": "https://www.beatport.com/release/corporis-claustra/7562161",
+   "apple": "https://music.apple.com/us/album/6817937276",
+   "itunes": "https://music.apple.com/us/album/6817937276?app=itunes",
+   "soundcloud": "https://soundcloud.com/rolaway-scmusic/corporis-claustra",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nALw_L-eZqLAx4Gj0hr7c-CZeBB3pJSn0",
+   "youtube": "https://youtu.be/HGQHE4tvRqI",
+   "deezer": "https://www.deezer.com/album/1110648212"
+  },
+  "fallback": "https://lnk.to/protea008"
+ },
+ {
+  "label": "protea",
+  "num": "007",
+  "artist": "Noven",
+  "title": "Tell Me",
+  "date": "2026-10-09",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6CG92osHWNygAntqmUwKCB",
+   "beatport": "https://www.beatport.com/release/tell-me/7500714",
+   "apple": "https://music.apple.com/us/album/6814819366",
+   "itunes": "https://music.apple.com/us/album/6814819366?app=itunes",
+   "soundcloud": "https://soundcloud.com/novenmusic/tell-me",
+   "youtube": "https://youtu.be/gxL1nfqc9YU",
+   "deezer": "https://www.deezer.com/album/1101685002"
+  },
+  "fallback": "https://lnk.to/protea007"
+ },
+ {
+  "label": "crocus",
+  "num": "096",
+  "artist": "David Vendetta, Smile (UA), Eva Korsun",
+  "title": "Song About Eva",
+  "date": "2026-09-25",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6bWeT7xRn8igFCI5caTviP",
+   "beatport": "https://www.beatport.com/release/song-about-eva/7376614",
+   "apple": "https://music.apple.com/us/album/6804011075",
+   "itunes": "https://music.apple.com/us/album/6804011075?app=itunes",
+   "soundcloud": "https://soundcloud.com/evakorsun/song-about-eva",
+   "youtube": "https://youtu.be/xf5I1tQ__3Y",
+   "deezer": "https://www.deezer.com/album/1059941542"
+  },
+  "fallback": "https://lnk.to/crocus096"
+ },
+ {
+  "label": "crocus",
+  "num": "095",
+  "artist": "G.O.D.A., Lith K",
+  "title": "Don't Stop Me",
+  "date": "2026-09-18",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2hkfpr8jHT3PzTK2CQOdgb",
+   "beatport": "https://www.beatport.com/release/dont-stop-me/7361796",
+   "apple": "https://music.apple.com/us/album/6802666981",
+   "itunes": "https://music.apple.com/us/album/6802666981?app=itunes",
+   "soundcloud": "https://soundcloud.com/goda100539/dont-stop-me",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m1Z7nypVm8nTMnUH-baTcfgwjyIO3ORts",
+   "youtube": "https://youtu.be/onnADorKYOc",
+   "deezer": "https://www.deezer.com/album/1057153912"
+  },
+  "fallback": "https://lnk.to/crocus095"
+ },
+ {
+  "label": "crocus",
+  "num": "094",
+  "artist": "Fab Akira",
+  "title": "Eclipses",
+  "date": "2026-09-11",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1ImbVzOQ5cnljJt6dvuk7F",
+   "beatport": "https://www.beatport.com/release/eclipses/7339832",
+   "apple": "https://music.apple.com/us/album/6800504076",
+   "itunes": "https://music.apple.com/us/album/6800504076?app=itunes",
+   "soundcloud": "https://soundcloud.com/user-760004659/eclipses-radio-edits-wav",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lJCxMD7LVFphMRCUIAbjWbTC5_LDbC650",
+   "youtube": "https://youtu.be/uwsr1O1bisM",
+   "deezer": "https://www.deezer.com/album/1077073402"
+  },
+  "fallback": "https://lnk.to/crocus094"
+ },
+ {
+  "label": "protea",
+  "num": "006",
+  "artist": "Blaher",
+  "title": "Stay Close",
+  "date": "2026-09-11",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2R7jMJZNoxNpL5LnmB3Bfj",
+   "beatport": "https://www.beatport.com/release/stay-close/7380362",
+   "apple": "https://music.apple.com/us/album/6804465640",
+   "itunes": "https://music.apple.com/us/album/6804465640?app=itunes",
+   "soundcloud": "https://soundcloud.com/blaher/stay-close-original-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n1rIlINNiuBvy8f56LtKMmb2oj8uahuzU",
+   "youtube": "https://youtu.be/27dwlJ3B2wQ",
+   "deezer": "https://www.deezer.com/album/1061129092"
+  },
+  "fallback": "https://lnk.to/protea006"
+ },
+ {
+  "label": "crocus",
+  "num": "093",
+  "artist": "Blade (UA)",
+  "title": "The Future Is Now",
+  "date": "2026-09-04",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/538wv740aFtEcBj56aSx7o",
+   "beatport": "https://www.beatport.com/release/the-future-is-now/7184678",
+   "apple": "https://music.apple.com/us/album/6789357072",
+   "itunes": "https://music.apple.com/us/album/6789357072?app=itunes",
+   "soundcloud": "https://soundcloud.com/blade-ua/the-future-is-now-1",
+   "youtube": "https://youtu.be/3ycA7auHXgA",
+   "deezer": "https://www.deezer.com/album/1025502612"
+  },
+  "fallback": "https://lnk.to/crocus093"
+ },
+ {
+  "label": "protea",
+  "num": "005",
+  "artist": "Sebastien Castillo",
+  "title": "My Heart",
+  "date": "2026-09-04",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1fJ7z5IsnpaPznqoHtBCf9",
+   "beatport": "https://www.beatport.com/release/my-heart/7339797",
+   "apple": "https://music.apple.com/us/album/6800501442",
+   "itunes": "https://music.apple.com/us/album/6800501442?app=itunes",
+   "soundcloud": "https://soundcloud.com/s-castillo/my-heart",
+   "youtube": "https://youtu.be/9zR2E0qaXz4",
+   "deezer": "https://www.deezer.com/album/745633341"
+  },
+  "fallback": "https://lnk.to/protea005"
+ },
+ {
+  "label": "crocus",
+  "num": "092",
+  "artist": "ONZO",
+  "title": "Dark Soul",
+  "date": "2026-08-28",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/78RwyFpM5CahC35NPNRZef",
+   "beatport": "https://www.beatport.com/release/dark-soul/7172714",
+   "apple": "https://music.apple.com/us/album/6788533753",
+   "itunes": "https://music.apple.com/us/album/6788533753?app=itunes",
+   "soundcloud": "https://soundcloud.com/musicbyonzo/dark-soul",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mkv6l5qEpTX2q4G9SlKK4xi6_wZKwbgdU",
+   "youtube": "https://youtu.be/2bH7VIqj4Kw",
+   "deezer": "https://www.deezer.com/album/1023594141"
+  },
+  "fallback": "https://lnk.to/crocus092"
+ },
+ {
+  "label": "protea",
+  "num": "004",
+  "artist": "Elias Kazais",
+  "title": "After Ours",
+  "date": "2026-08-28",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5IWUvnEu6EJYY9h8vp2mzq",
+   "beatport": "https://www.beatport.com/release/after-ours/7172759",
+   "apple": "https://music.apple.com/us/album/6788534305",
+   "itunes": "https://music.apple.com/us/album/6788534305?app=itunes",
+   "soundcloud": "https://soundcloud.com/elias-kazais/after-ours",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5HYRD2hBY6dcC46Tsi4091d4zBfjGFRY",
+   "youtube": "https://youtu.be/xHDR3LJru90",
+   "deezer": "https://www.deezer.com/album/1023598411"
+  },
+  "fallback": "https://lnk.to/protea004"
+ },
+ {
+  "label": "crocus",
+  "num": "091",
+  "artist": "Scandwell",
+  "title": "Destino",
+  "date": "2026-08-21",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6dkqrU56MvtVatx6T3vJ4s",
+   "beatport": "https://www.beatport.com/release/destino/7168289",
+   "apple": "https://music.apple.com/us/album/6788126208",
+   "itunes": "https://music.apple.com/us/album/6788126208?app=itunes",
+   "soundcloud": "https://soundcloud.com/user-216291583/destino",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ki3n49y9XWaadfoEW-4bgc5Hv31WInkqk",
+   "youtube": "https://youtu.be/cbItZ5Qr9T0",
+   "deezer": "https://www.deezer.com/album/1022647101"
+  },
+  "fallback": "https://lnk.to/crocus091"
+ },
+ {
+  "label": "protea",
+  "num": "003",
+  "artist": "ZOOB",
+  "title": "No Stopping Now",
+  "date": "2026-08-21",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0Q4rQR3ZUTpTBcfmSdisaa",
+   "beatport": "https://www.beatport.com/release/no-stopping-now/7276103",
+   "apple": "https://music.apple.com/us/album/6795508392",
+   "itunes": "https://music.apple.com/us/album/6795508392?app=itunes",
+   "soundcloud": "https://soundcloud.com/zoob-sc/no-stopping-now",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nOkzOEFt8aIsPZ4QmWiiFXGZ_Ks0gJbfg",
+   "youtube": "https://youtu.be/_I95KX8CwLg"
+  },
+  "fallback": "https://lnk.to/protea003"
+ },
+ {
+  "label": "crocus",
+  "num": "090",
+  "artist": "Sebastien Castillo",
+  "title": "Take More",
+  "date": "2026-08-14",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/79xBrqpaPG9I0jEkqtSOsa",
+   "beatport": "https://www.beatport.com/release/take-more/7168264",
+   "apple": "https://music.apple.com/us/album/6788122054",
+   "itunes": "https://music.apple.com/us/album/6788122054?app=itunes",
+   "soundcloud": "https://soundcloud.com/s-castillo/take-more",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRr2hJKlI_ZuavgEKySdpmBkWKhMocZJg",
+   "youtube": "https://youtu.be/c47k9buWsN8",
+   "deezer": "https://www.deezer.com/album/1022631661"
+  },
+  "fallback": "https://lnk.to/crocus090"
+ },
+ {
+  "label": "protea",
+  "num": "002",
+  "artist": "Hrag Beko",
+  "title": "Sexy Crazy",
+  "date": "2026-08-14",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/04zwAdI7RRcWFBFuuwg0cr",
+   "beatport": "https://www.beatport.com/release/sexy-crazy/7041722",
+   "apple": "https://music.apple.com/us/album/6778277866",
+   "itunes": "https://music.apple.com/us/album/6778277866?app=itunes",
+   "soundcloud": "https://soundcloud.com/hrag-beko/sexy-crazy",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n91t5vlDlv-SSj9hvpxK0imb-61LKNSG4",
+   "youtube": "https://youtu.be/x2yzrd-px2w",
+   "deezer": "https://www.deezer.com/album/1001266361"
+  },
+  "fallback": "https://lnk.to/protea002"
+ },
+ {
+  "label": "crocus",
+  "num": "089",
+  "artist": "KAELUM",
+  "title": "Spiritus",
+  "date": "2026-08-07",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6FlFj3PRGZa9Z348kZQxc9",
+   "beatport": "https://www.beatport.com/release/spiritus/7036110",
+   "apple": "https://music.apple.com/us/album/6777784183",
+   "itunes": "https://music.apple.com/us/album/6777784183?app=itunes",
+   "soundcloud": "https://soundcloud.com/kaelummusic/spiritus-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l2o-vi5SQPZLpyNLJQTqmjiv9ExqzVDtQ",
+   "youtube": "https://youtu.be/0AhBuve9WC4",
+   "deezer": "https://www.deezer.com/album/1000203891"
+  },
+  "fallback": "https://lnk.to/crocus089"
+ },
+ {
+  "label": "protea",
+  "num": "001",
+  "artist": "Gokhan Aydogmus",
+  "title": "Moonlight",
+  "date": "2026-08-07",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3mw9RggQhZl2FTgqdmZwAH",
+   "beatport": "https://www.beatport.com/release/moonlight/7041346",
+   "apple": "https://music.apple.com/us/album/6778200239",
+   "itunes": "https://music.apple.com/us/album/6778200239?app=itunes",
+   "soundcloud": "https://soundcloud.com/gokhanaydogmus/moonlight-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAA2AB0J-F-fzcGiP2t5eIPMg6k1SIVxc",
+   "youtube": "https://youtu.be/NOxf_kcQrxc",
+   "deezer": "https://www.deezer.com/album/1001255271"
+  },
+  "fallback": "https://lnk.to/protea001"
+ },
+ {
+  "label": "crocus",
+  "num": "088",
+  "artist": "Paco S less",
+  "title": "Say My Name",
+  "date": "2026-07-31",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/track/53WT83JPpzsAEwkmvl2Lcw",
+   "beatport": "https://www.beatport.com/release/say-my-name/7036105",
+   "apple": "https://music.apple.com/us/album/6777783134",
+   "itunes": "https://music.apple.com/us/album/6777783134?app=itunes",
+   "soundcloud": "https://on.soundcloud.com/97k72Qg1VIGww2lEZG",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kwdxorFMiCr7T_2TsKQfrL2RdTifDz5Ew",
+   "youtube": "https://youtu.be/xPbUeY7O0k4"
+  },
+  "fallback": "https://lnk.to/crocus088"
+ },
+ {
+  "label": "crocus",
+  "num": "087",
+  "artist": "Smile (UA), Eva Korsun",
+  "title": "Eva (UA Version)",
+  "date": "2026-07-24",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0oi5BDWpbZpQJ8gKfAcue0",
+   "beatport": "https://www.beatport.com/release/eva/7008029",
+   "apple": "https://music.apple.com/us/album/6775598546",
+   "itunes": "https://music.apple.com/us/album/6775598546?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus087-smile-ua-eva-korsun",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_leNTtqWJh-NLP-JlsPRNQuH6fSBcKT79w",
+   "youtube": "https://youtu.be/MR5mtROSWrM",
+   "deezer": "https://www.deezer.com/album/995846711"
+  },
+  "fallback": "https://lnk.to/crocus087"
+ },
+ {
+  "label": "crocus",
+  "num": "086",
+  "artist": "Hrag Beko",
+  "title": "Feel The Bass",
+  "date": "2026-07-17",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7aefiZtjO44fYySXufKRPm",
+   "beatport": "https://www.beatport.com/release/feel-the-bass/7041113",
+   "apple": "https://music.apple.com/us/album/6778175162",
+   "itunes": "https://music.apple.com/us/album/6778175162?app=itunes",
+   "soundcloud": "https://soundcloud.com/hrag-beko/feel-the-bass",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mxzTwITesEsjp84hw17PULRqINU99FwxA",
+   "youtube": "https://youtu.be/4ah0u-cc770",
+   "deezer": "https://www.deezer.com/album/1001192381"
+  },
+  "fallback": "https://lnk.to/crocus086"
+ },
+ {
+  "label": "crocus",
+  "num": "085",
+  "artist": "Neil Richter",
+  "title": "Hear Me",
+  "date": "2026-07-10",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1wj8KIQw4WfEAGrDFnOUdQ",
+   "beatport": "https://www.beatport.com/release/hear-me/7003850",
+   "apple": "https://music.apple.com/us/album/1474313751",
+   "itunes": "https://music.apple.com/us/album/1474313751?app=itunes",
+   "soundcloud": "https://soundcloud.com/dj-neil/hear-me",
+   "youtube": "https://youtu.be/xUZRcZQOzLU",
+   "deezer": "https://www.deezer.com/album/835423222"
+  },
+  "fallback": "https://lnk.to/crocus085"
+ },
+ {
+  "label": "crocus",
+  "num": "084",
+  "artist": "Porch Pirate",
+  "title": "In The Void",
+  "date": "2026-07-03",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/69aJyVG7A1OM2xVwtxo3zj",
+   "beatport": "https://www.beatport.com/release/in-the-void/6897545",
+   "apple": "https://music.apple.com/us/album/6766359289",
+   "itunes": "https://music.apple.com/us/album/6766359289?app=itunes",
+   "soundcloud": "https://soundcloud.com/porchpirate/in-the-void",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kRNcr0J4eih0Fb6vGFLaS82cQKTaEHNQs",
+   "youtube": "https://youtu.be/zHABdsGt2iA",
+   "deezer": "https://www.deezer.com/album/975704611"
+  },
+  "fallback": "https://lnk.to/crocus084"
+ },
+ {
+  "label": "crocus",
+  "num": "083",
+  "artist": "Lucas Limas, Kaus Mode",
+  "title": "Silent Hill",
+  "date": "2026-06-26",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/77ioFLgSv5zbRJtVn7vgV6",
+   "beatport": "https://www.beatport.com/release/silent-hill/6947085",
+   "apple": "https://music.apple.com/us/album/6770348890",
+   "itunes": "https://music.apple.com/us/album/6770348890?app=itunes",
+   "soundcloud": "https://soundcloud.com/lucaslimasart/silent-hill",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nbLXJ55_rbxaiunzVuS95WgSrCiJbhuN4",
+   "youtube": "https://youtu.be/_sqZ7J9J39o",
+   "deezer": "https://www.deezer.com/album/985103031"
+  },
+  "fallback": "https://lnk.to/crocus083"
+ },
+ {
+  "label": "crocus",
+  "num": "082",
+  "artist": "NIIDO, Antua Hale",
+  "title": "Amor Real",
+  "date": "2026-06-19",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3dT0ESZRDnWy6fUQErfDfn",
+   "beatport": "https://www.beatport.com/release/amor-real/6869588",
+   "apple": "https://music.apple.com/us/album/1895716513",
+   "itunes": "https://music.apple.com/us/album/1895716513?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lac_r6O73JeiPC54Y-NLkKwbLKs3l972Y",
+   "youtube": "https://youtu.be/uOiQ1oaQouA",
+   "deezer": "https://www.deezer.com/album/971214971"
+  },
+  "fallback": "https://lnk.to/crocus082"
+ },
+ {
+  "label": "crocus",
+  "num": "081",
+  "artist": "Lou Cypher",
+  "title": "Feel Like",
+  "date": "2026-06-12",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2oyzkowC9QWI6hfBg9Q8Uf",
+   "beatport": "https://www.beatport.com/release/feel-like/6871051",
+   "apple": "https://music.apple.com/us/album/1895753955",
+   "itunes": "https://music.apple.com/us/album/1895753955?app=itunes",
+   "soundcloud": "https://soundcloud.com/burakgurturk/feel-like",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n1wZn_Ufw2G4FEKKAK6T7BqwN_HrHL-pY",
+   "youtube": "https://youtu.be/JdRAC6-oQB8",
+   "deezer": "https://www.deezer.com/album/971488551"
+  },
+  "fallback": "https://lnk.to/crocus081"
+ },
+ {
+  "label": "crocus",
+  "num": "080",
+  "artist": "Sergue",
+  "title": "Tension",
+  "date": "2026-06-05",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2O0dKhuoDD56gdzGVwkKfy",
+   "beatport": "https://www.beatport.com/release/tension/6860371",
+   "apple": "https://music.apple.com/us/album/1895492253",
+   "itunes": "https://music.apple.com/us/album/1895492253?app=itunes",
+   "soundcloud": "https://soundcloud.com/serguemusic/tension",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mc2w0YNo1wVPCUJp4FyCJmxq3jkhlwaE4",
+   "youtube": "https://youtu.be/lHNWnntT-B8",
+   "deezer": "https://www.deezer.com/album/969576621"
+  },
+  "fallback": "https://lnk.to/crocus080"
+ },
+ {
+  "label": "crocus",
+  "num": "079",
+  "artist": "David Vendetta, Puncher, Smile (UA)",
+  "title": "We Are The Light",
+  "date": "2026-05-29",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7lmqWVwdNIsRftsuAV0foz",
+   "beatport": "https://www.beatport.com/release/we-are-the-light/6771718",
+   "apple": "https://music.apple.com/us/album/1890815839",
+   "itunes": "https://music.apple.com/us/album/1890815839?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus079-david-vendetta",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mB4QzP4fXEbxLDf6-9Xd95xvbaHGLaEyM",
+   "youtube": "https://youtu.be/jkPSF9euw3g",
+   "deezer": "https://www.deezer.com/album/954759981"
+  },
+  "fallback": "https://lnk.to/crocus079"
+ },
+ {
+  "label": "crocus",
+  "num": "078",
+  "artist": "Travisfaction",
+  "title": "Watch Out",
+  "date": "2026-05-22",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/4VBTFSBbfDEX6rhkiqoAE3",
+   "beatport": "https://www.beatport.com/release/watch-out/6826655",
+   "apple": "https://music.apple.com/us/album/1894454911",
+   "itunes": "https://music.apple.com/us/album/1894454911?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kCfMZfRpTeX6VQ04CqY75SgPLkJ63Q8VA",
+   "youtube": "https://youtu.be/U1ePwRl3nM0",
+   "deezer": "https://www.deezer.com/album/964304161"
+  },
+  "fallback": "https://lnk.to/crocus078"
+ },
+ {
+  "label": "crocus",
+  "num": "077",
+  "artist": "Sebastien Castillo",
+  "title": "Voyage",
+  "date": "2026-05-15",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5w9hbo2Lup66nw13gKZhDq",
+   "beatport": "https://www.beatport.com/release/voyage/6775247",
+   "apple": "https://music.apple.com/us/album/1891160624",
+   "itunes": "https://music.apple.com/us/album/1891160624?app=itunes",
+   "soundcloud": "https://soundcloud.com/s-castillo/voyage",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mq4nn1spuaDd81sv3XGXtqiDXZGy_8lfg",
+   "youtube": "https://youtu.be/5-zyTuSYXWk",
+   "deezer": "https://www.deezer.com/album/955698161"
+  },
+  "fallback": "https://lnk.to/crocus077"
+ },
+ {
+  "label": "crocus",
+  "num": "076",
+  "artist": "KAELUM",
+  "title": "Set Me Free",
+  "date": "2026-05-08",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2AUIrz6paywqBZfnl6x5cS",
+   "beatport": "https://www.beatport.com/release/set-me-free/6741653",
+   "apple": "https://music.apple.com/us/album/1888991955",
+   "itunes": "https://music.apple.com/us/album/1888991955?app=itunes",
+   "soundcloud": "https://soundcloud.com/kaelummusic/set-me-free-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m8OLahY3r8PruApYYC2DMzowePTrqeNu8",
+   "youtube": "https://youtu.be/cx3lL0ygLZw",
+   "deezer": "https://www.deezer.com/album/950098201"
+  },
+  "fallback": "https://lnk.to/crocus076"
+ },
+ {
+  "label": "crocus",
+  "num": "075",
+  "artist": "TERRAZZA, Wra1th",
+  "title": "Universum",
+  "date": "2026-05-01",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1u1f5EGNoFvtPfY4vkEuca",
+   "beatport": "https://www.beatport.com/release/universum/6741625",
+   "apple": "https://music.apple.com/us/album/1888987462",
+   "itunes": "https://music.apple.com/us/album/1888987462?app=itunes",
+   "soundcloud": "https://soundcloud.com/terrazzaofc/universum-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_niRXYmJ8XUneVyoKnrEjX_7y0Mkcp0RzU",
+   "youtube": "https://youtu.be/wSsw42lWAJQ",
+   "deezer": "https://www.deezer.com/album/950089101"
+  },
+  "fallback": "https://lnk.to/crocus075"
+ },
+ {
+  "label": "crocus",
+  "num": "074",
+  "artist": "Aryiss",
+  "title": "Loca",
+  "date": "2026-04-24",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0RRj7AvZLwWDGv7A1CRF34",
+   "beatport": "https://www.beatport.com/release/loca/6433999",
+   "apple": "https://music.apple.com/us/album/1884741428",
+   "itunes": "https://music.apple.com/us/album/1884741428?app=itunes",
+   "soundcloud": "https://soundcloud.com/aryissmusic/loca",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k5gq5FRG8A4ETP-3tGakT-Ptms56r24hQ",
+   "youtube": "https://youtu.be/osDCPlkfZfs",
+   "deezer": "https://www.deezer.com/album/938672641"
+  },
+  "fallback": "https://lnk.to/crocus074"
+ },
+ {
+  "label": "crocus",
+  "num": "073",
+  "artist": "Heisen",
+  "title": "Never Alone",
+  "date": "2026-04-17",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5jhLKT0GqDUdlg5cGjNOL5",
+   "beatport": "https://www.beatport.com/release/never-alone/6434054",
+   "apple": "https://music.apple.com/us/album/1884726015",
+   "itunes": "https://music.apple.com/us/album/1884726015?app=itunes",
+   "soundcloud": "https://soundcloud.com/djheisenmusic/never-alone-extended-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k2cDMUQaT3BXRR5IAv0sMNzFkIEZVVgBk",
+   "youtube": "https://youtu.be/2we5dtpfPZA",
+   "deezer": "https://www.deezer.com/album/938619871"
+  },
+  "fallback": "https://lnk.to/crocus073"
+ },
+ {
+  "label": "crocus",
+  "num": "072",
+  "artist": "Tetractys",
+  "title": "Where The Light Lives",
+  "date": "2026-04-10",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3qim9q1cozUr1K40HJBrha",
+   "beatport": "https://www.beatport.com/release/where-the-light-lives/5980794",
+   "apple": "https://music.apple.com/us/album/1879871561",
+   "itunes": "https://music.apple.com/us/album/1879871561?app=itunes",
+   "soundcloud": "https://soundcloud.com/electro_waves/premiere-tetractys-where-the",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lP9QbPbaZKue6765JJZIEXDr_pJhTwdP4",
+   "youtube": "https://youtu.be/9MZM58Ij6cU",
+   "deezer": "https://www.deezer.com/album/926549771"
+  },
+  "fallback": "https://lnk.to/crocus072"
+ },
+ {
+  "label": "crocus",
+  "num": "071",
+  "artist": "N3dek",
+  "title": "God is a DJ",
+  "date": "2026-04-03",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/00iSC894e3ZpsRTaIDpLrs",
+   "beatport": "https://www.beatport.com/release/god-is-a-dj/6211124",
+   "apple": "https://music.apple.com/us/album/1881811207",
+   "itunes": "https://music.apple.com/us/album/1881811207?app=itunes",
+   "soundcloud": "https://on.soundcloud.com/uhbLnm5bGgW96f9QjN",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_naMSaceh6sl5Bb4z5fD7seb2cMzzMwM6Q",
+   "youtube": "https://youtu.be/PLtwjlgb5xY",
+   "deezer": "https://www.deezer.com/album/931074341"
+  },
+  "fallback": "https://lnk.to/crocus071"
+ },
+ {
+  "label": "crocus",
+  "num": "070",
+  "artist": "Tunes For My Wife",
+  "title": "Out Of Place",
+  "date": "2026-03-27",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/15tzYHCbC0jfPV7FDdYycP",
+   "beatport": "https://www.beatport.com/release/out-of-place/5881187",
+   "apple": "https://music.apple.com/us/album/1874272006",
+   "itunes": "https://music.apple.com/us/album/1874272006?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mY9WSDmvYAH8Y3ht1EBcomRwKPbO9rD4o",
+   "youtube": "https://youtu.be/okel3syY-9w",
+   "deezer": "https://www.deezer.com/album/910864581"
+  },
+  "fallback": "https://lnk.to/crocus070"
+ },
+ {
+  "label": "crocus",
+  "num": "069",
+  "artist": "Matthew Vertino",
+  "title": "Taboo",
+  "date": "2026-03-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5BFLUE078yLS3zyMMqpmjy",
+   "beatport": "https://www.beatport.com/release/taboo/5881185",
+   "apple": "https://music.apple.com/us/album/1874271846",
+   "itunes": "https://music.apple.com/us/album/1874271846?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mGW5QnbbGjaia5y-CCYgVoPfCU2FoOpuE",
+   "youtube": "https://youtu.be/gajnBvNqB28",
+   "deezer": "https://www.deezer.com/album/910862061"
+  },
+  "fallback": "https://lnk.to/crocus069"
+ },
+ {
+  "label": "crocus",
+  "num": "068",
+  "artist": "Lift Bliss",
+  "title": "Turning",
+  "date": "2026-03-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3LH474EjAl23G6aHWMGVAX",
+   "beatport": "https://www.beatport.com/release/turning/5880108",
+   "apple": "https://music.apple.com/us/album/1874135782",
+   "itunes": "https://music.apple.com/us/album/1874135782?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kh7mKUE8MxEMlq8SEINgyppxeF7CJqTVM",
+   "youtube": "https://youtu.be/S0gTUnhzAyM",
+   "deezer": "https://www.deezer.com/album/910530951"
+  },
+  "fallback": "https://lnk.to/crocus068"
+ },
+ {
+  "label": "crocus",
+  "num": "067",
+  "artist": "Sebastien Castillo",
+  "title": "Kamalaya",
+  "date": "2026-03-06",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5bXcTY6RmEP4dpOUg9a6wG",
+   "beatport": "https://www.beatport.com/release/kamalaya/5849287",
+   "apple": "https://music.apple.com/us/album/1871594079",
+   "itunes": "https://music.apple.com/us/album/1871594079?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nBpwaPorlHFzhcv307ttMoszuKDX824Mw",
+   "youtube": "https://youtu.be/aDE0u2q38ek",
+   "deezer": "https://www.deezer.com/album/903995962"
+  },
+  "fallback": "https://lnk.to/crocus067"
+ },
+ {
+  "label": "crocus",
+  "num": "066",
+  "artist": "Julian Runge",
+  "title": "Energy",
+  "date": "2026-02-27",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0drmKqGFxoW3pe2hauoD0L",
+   "beatport": "https://www.beatport.com/release/energy/5849229",
+   "apple": "https://music.apple.com/us/album/1871593201",
+   "itunes": "https://music.apple.com/us/album/1871593201?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0GJHNSM5R",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_knR3IDNlntUq3OU5IX8fkG-bWOyzi8WMk",
+   "youtube": "https://youtu.be/ihqBFTfXsR0",
+   "deezer": "https://www.deezer.com/album/903992982"
+  },
+  "fallback": "https://lnk.to/crocus066"
+ },
+ {
+  "label": "crocus",
+  "num": "065",
+  "artist": "Alex Deeper",
+  "title": "Hold Me Close",
+  "date": "2026-02-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0vJjRwNpBFrkWmp1j1bMoK",
+   "beatport": "https://www.beatport.com/release/hold-me-close/5850132",
+   "apple": "https://music.apple.com/us/album/1871700477",
+   "itunes": "https://music.apple.com/us/album/1871700477?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mqYV7SfGKK1VfmOQ_j6xQfFBo_Gw0C4yE",
+   "youtube": "https://youtu.be/LzNekwx5WWE",
+   "deezer": "https://www.deezer.com/album/904291942"
+  },
+  "fallback": "https://lnk.to/crocus065"
+ },
+ {
+  "label": "crocus",
+  "num": "064",
+  "artist": "Aleh Team, Abradan",
+  "title": "Something",
+  "date": "2026-02-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1jnWn0qzggp2E4aQwUWB5L",
+   "beatport": "https://www.beatport.com/release/something/5651112",
+   "apple": "https://music.apple.com/us/album/1855957301",
+   "itunes": "https://music.apple.com/us/album/1855957301?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nxeSh_4guVLrADM1kdZx-3za41XWd3VOo",
+   "youtube": "https://youtu.be/QmlrUSxkhQM",
+   "deezer": "https://www.deezer.com/album/863978142"
+  },
+  "fallback": "https://lnk.to/crocus064"
+ },
+ {
+  "label": "crocus",
+  "num": "063",
+  "artist": "Trebuen",
+  "title": "NRG",
+  "date": "2026-02-06",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1wCakhp31pzQ3meYN39lX6",
+   "beatport": "https://www.beatport.com/release/nrg/5754920",
+   "apple": "https://music.apple.com/us/album/1864032593",
+   "itunes": "https://music.apple.com/us/album/1864032593?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lUaLCBcIiwTQ9gXDQfJeoYZAzlCZXT-z8",
+   "youtube": "https://youtu.be/ZROnAYY3yJQ",
+   "deezer": "https://www.deezer.com/album/884517612"
+  },
+  "fallback": "https://lnk.to/crocus063"
+ },
+ {
+  "label": "crocus",
+  "num": "062",
+  "artist": "NEM3SI$",
+  "title": "Searching For The Light",
+  "date": "2026-01-30",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3NFU43UW4CdKg23FFHSreT",
+   "beatport": "https://www.beatport.com/release/searching-for-the-light/5788807",
+   "apple": "https://music.apple.com/us/album/1867761085",
+   "itunes": "https://music.apple.com/us/album/1867761085?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nt03vYZbtgESkmovMmNmc502rk8fOD7js",
+   "youtube": "https://youtu.be/idEn2pYh0eM",
+   "deezer": "https://www.deezer.com/album/894124312"
+  },
+  "fallback": "https://lnk.to/crocus062"
+ },
+ {
+  "label": "crocus",
+  "num": "061",
+  "artist": "Puncher, Smile (UA)",
+  "title": "Warmth",
+  "date": "2026-01-23",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/60BjA8JBkqbqxXYk5Hkqif",
+   "beatport": "https://www.beatport.com/release/warmth/5714377",
+   "apple": "https://music.apple.com/us/album/1861329169",
+   "itunes": "https://music.apple.com/us/album/1861329169?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n-gBD_ulQNyA_-dU2xl8l8J71KSRyuiz4",
+   "youtube": "https://youtu.be/coEI4p1KwRY",
+   "deezer": "https://www.deezer.com/album/877192702"
+  },
+  "fallback": "https://lnk.to/crocus061"
+ },
+ {
+  "label": "crocus",
+  "num": "060",
+  "artist": "TrippleB, Letuchyi, Blade (UA)",
+  "title": "Check My Pulse EP",
+  "date": "2026-01-16",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0I1cp17QAdLPYN2p5QmMLo",
+   "beatport": "https://www.beatport.com/release/check-my-pulse/5746771",
+   "apple": "https://music.apple.com/us/album/1863281722",
+   "itunes": "https://music.apple.com/us/album/1863281722?app=itunes",
+   "soundcloud": "https://soundcloud.com/trippleb42355/sets/check-my-pulse-1",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nD9FoB5rsBmtmaZqpppQEQYaPzKLm8-CE",
+   "youtube": "https://youtu.be/-ookzMa1PEI",
+   "deezer": "https://www.deezer.com/album/882384252"
+  },
+  "fallback": "https://lnk.to/crocus060"
+ },
+ {
+  "label": "crocus",
+  "num": "059",
+  "artist": "Sebastien Castillo",
+  "title": "Never Ends",
+  "date": "2026-01-09",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/track/7nl8YNE7OyjO0CVyOw3d5m",
+   "beatport": "https://www.beatport.com/release/never-ends/5553728",
+   "apple": "https://music.apple.com/us/song/never-ends/1850329241",
+   "itunes": "https://music.apple.com/us/song/never-ends/1850329241?app=itunes",
+   "ytmusic": "https://music.youtube.com/watch?v=dybwvobHHrA",
+   "youtube": "https://youtu.be/h63t7aqv0-4"
+  },
+  "fallback": "https://lnk.to/crocus059"
+ },
+ {
+  "label": "crocus",
+  "num": "058",
+  "artist": "Procopis Gkouklias",
+  "title": "Rhodanthe",
+  "date": "2026-01-02",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6Ei4j58i0U9vrjJTaZszD2",
+   "beatport": "https://www.beatport.com/release/rhodanthe/5644919",
+   "apple": "https://music.apple.com/us/album/1854924217",
+   "itunes": "https://music.apple.com/us/album/1854924217?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0G3D5FN8C",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lLZ-rLb8zcBekRaiBD4dfr_-vJ3hbmLgA",
+   "youtube": "https://youtu.be/-DFSFm3C0aQ",
+   "deezer": "https://www.deezer.com/album/861548012"
+  },
+  "fallback": "https://lnk.to/crocus058"
+ },
+ {
+  "label": "crocus",
+  "num": "057",
+  "artist": "Tumzz, EVE, Julian Runge",
+  "title": "Tak Tak",
+  "date": "2025-12-26",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/58wU8uUzfVJewX7xl6z8W9",
+   "beatport": "https://www.beatport.com/release/tak-tak/5547245",
+   "apple": "https://music.apple.com/us/album/1849523873",
+   "itunes": "https://music.apple.com/us/album/1849523873?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FY8M8Q74",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQH8mNGPLI2761ZiGaKd01jq7kNxJ7Zz0",
+   "youtube": "https://youtu.be/c0HNdud_Zdc",
+   "deezer": "https://www.deezer.com/album/846863132"
+  },
+  "fallback": "https://lnk.to/crocus057"
+ },
+ {
+  "label": "crocus",
+  "num": "056",
+  "artist": "DJ Geri",
+  "title": "Control of Eternity",
+  "date": "2025-12-19",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0jdqzgn4oZMG0TfJPx20Oh",
+   "beatport": "https://www.beatport.com/release/control-of-eternity/5534557",
+   "apple": "https://music.apple.com/us/album/1848213145",
+   "itunes": "https://music.apple.com/us/album/1848213145?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FXHZX9BM",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kROJphzhBwPDwxQL2Giwx2FfPlRf59WZU",
+   "youtube": "https://youtu.be/eV_FRgBEvng",
+   "deezer": "https://www.deezer.com/album/843298292"
+  },
+  "fallback": "https://lnk.to/crocus056"
+ },
+ {
+  "label": "crocus",
+  "num": "055",
+  "artist": "KENTA",
+  "title": "Echoes of Power",
+  "date": "2025-12-12",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6buCi6b8w0S7XXwEFPlwiA",
+   "beatport": "https://www.beatport.com/release/echoes-of-power/5620707",
+   "apple": "https://music.apple.com/us/album/1853513352",
+   "itunes": "https://music.apple.com/us/album/1853513352?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0G2LXCPHD",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_noJuSbfqk35ZTR-kCvoMMkoK06lj3zOaM",
+   "youtube": "https://youtu.be/s1R2Mfkjrig",
+   "deezer": "https://www.deezer.com/album/858100192"
+  },
+  "fallback": "https://lnk.to/crocus055"
+ },
+ {
+  "label": "crocus",
+  "num": "054",
+  "artist": "Kamiel Kiko",
+  "title": "Black Drift",
+  "date": "2025-12-05",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6L4UB4IZGibBgpf4hal07v",
+   "beatport": "https://www.beatport.com/release/black-drift/5532402",
+   "apple": "https://music.apple.com/us/album/1847993466",
+   "itunes": "https://music.apple.com/us/album/1847993466?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FXCBR6TY",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nTYoi4juf4b705YTwvTA5WGthPFtyCZo4",
+   "youtube": "https://youtu.be/znWCmu2rWFs",
+   "deezer": "https://www.deezer.com/album/842709062"
+  },
+  "fallback": "https://lnk.to/crocus054"
+ },
+ {
+  "label": "crocus",
+  "num": "053",
+  "artist": "BAR_TY B",
+  "title": "Bang",
+  "date": "2025-11-28",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2lWo93z5m6HnUi8oiH6jpw",
+   "beatport": "https://www.beatport.com/release/bang/5501218",
+   "apple": "https://music.apple.com/us/album/1845909957",
+   "itunes": "https://music.apple.com/us/album/1845909957?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FVZQH47B",
+   "youtube": "https://youtu.be/FBxuqD-36Uc",
+   "deezer": "https://www.deezer.com/album/837321452"
+  },
+  "fallback": "https://lnk.to/crocus053"
+ },
+ {
+  "label": "crocus",
+  "num": "052",
+  "artist": "S_Zer0",
+  "title": "Hypnotized",
+  "date": "2025-11-21",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3zjeezKhFTETfsKy82lGU4",
+   "beatport": "https://www.beatport.com/release/hypnotized/5496781",
+   "apple": "https://music.apple.com/us/album/1845433697",
+   "itunes": "https://music.apple.com/us/album/1845433697?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FVSVDWKQ",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lfb9rbPu5wt_ZnVai4koap98ncKGBcm4A",
+   "youtube": "https://youtu.be/6R6iQVu2Mhs",
+   "deezer": "https://www.deezer.com/album/835957372"
+  },
+  "fallback": "https://lnk.to/crocus052"
+ },
+ {
+  "label": "crocus",
+  "num": "051",
+  "artist": "AaYmin",
+  "title": "Iridium Skies",
+  "date": "2025-11-14",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2CqTcpoMDYKVT3N3lspYe5",
+   "beatport": "https://www.beatport.com/release/iridium-skies/5441116",
+   "apple": "https://music.apple.com/us/album/1843200753",
+   "itunes": "https://music.apple.com/us/album/1843200753?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FTBY8LJZ",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kNlmhPT4OKUJiCO8tirJvIrG_Z8kU_HaA",
+   "youtube": "https://youtu.be/DJsNF06RzW8",
+   "deezer": "https://www.deezer.com/album/830240311"
+  },
+  "fallback": "https://lnk.to/crocus051"
+ },
+ {
+  "label": "crocus",
+  "num": "050",
+  "artist": "Sebastien Castillo",
+  "title": "Oltre Il Velo",
+  "date": "2025-11-07",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5QaVomfloiulFWBsHqUPMP",
+   "beatport": "https://www.beatport.com/release/oltre-il-velo/5441046",
+   "apple": "https://music.apple.com/us/album/1843198279",
+   "itunes": "https://music.apple.com/us/album/1843198279?app=itunes",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mSFfy6ic8Aim826y1kvAovc8CNRM9Sibo",
+   "youtube": "https://youtu.be/aN7KRauXR18",
+   "deezer": "https://www.deezer.com/album/830232921"
+  },
+  "fallback": "https://lnk.to/crocus050"
+ },
+ {
+  "label": "crocus",
+  "num": "049",
+  "artist": "Mario OP",
+  "title": "Locked Up",
+  "date": "2025-10-31",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/22c49lQH3hNGESEDeZQw4W",
+   "beatport": "https://www.beatport.com/release/locked-up/5440960",
+   "apple": "https://music.apple.com/us/album/1843198034",
+   "itunes": "https://music.apple.com/us/album/1843198034?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FTC1WG5M",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n4jlf0PB2neOr3NkTwqPfEThehWTYFLjM",
+   "youtube": "https://youtu.be/Mbew27xLPJ8",
+   "deezer": "https://www.deezer.com/album/830232951"
+  },
+  "fallback": "https://lnk.to/crocus049"
+ },
+ {
+  "label": "crocus",
+  "num": "048",
+  "artist": "AIEOU, bod.mod",
+  "title": "Explore the Future",
+  "date": "2025-10-24",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3InLdshG3DA689maa7K7aT",
+   "beatport": "https://www.beatport.com/release/explore-the-future/5358906",
+   "apple": "https://music.apple.com/us/album/1838145470",
+   "itunes": "https://music.apple.com/us/album/1838145470?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FQ2YT43Z",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus048-aieou-bodmod-explore-the-future",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ketVVJbnm8ZYpkkvQrT6tfYd86jyYtLzk",
+   "youtube": "https://youtu.be/oSWeDM46Jl0",
+   "deezer": "https://www.deezer.com/album/817150471"
+  },
+  "fallback": "https://lnk.to/crocus048"
+ },
+ {
+  "label": "crocus",
+  "num": "047",
+  "artist": "Hottime",
+  "title": "No Love Lost",
+  "date": "2025-10-17",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1DNONCY3eKJ7D5YeDxn0ya",
+   "beatport": "https://www.beatport.com/release/no-love-lost/5364462",
+   "apple": "https://music.apple.com/us/album/1838600704",
+   "itunes": "https://music.apple.com/us/album/1838600704?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FQ7Q7K16",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus047-hottime-no-love-lost",
+   "youtube": "https://youtu.be/d6dwKXt6LT8",
+   "deezer": "https://www.deezer.com/album/818193311"
+  },
+  "fallback": "https://lnk.to/crocus047"
+ },
+ {
+  "label": "crocus",
+  "num": "046",
+  "artist": "Abradan",
+  "title": "Fathom",
+  "date": "2025-10-10",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2T1j6wxjZ1j5m4QGwaRHtr",
+   "beatport": "https://www.beatport.com/release/fathom/5319240",
+   "apple": "https://music.apple.com/us/album/1836012348",
+   "itunes": "https://music.apple.com/us/album/1836012348?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FNYMX799",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus046-ornican-follow-you",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lbgxYrNIaitI_Xhjm6bYwiAnDeTpBTsWc",
+   "youtube": "https://youtu.be/Oi4gjaHZJSE",
+   "deezer": "https://www.deezer.com/album/811726191"
+  },
+  "fallback": "https://lnk.to/crocus046"
+ },
+ {
+  "label": "crocus",
+  "num": "045",
+  "artist": "Cimmerian",
+  "title": "LSD",
+  "date": "2025-10-03",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6p8D8Sy6MASa8hQiFzzbg0",
+   "beatport": "https://www.beatport.com/release/lsd/5319497",
+   "apple": "https://music.apple.com/us/album/1836018203",
+   "itunes": "https://music.apple.com/us/album/1836018203?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FNZ5B39W",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus045-cimmerian-lsd",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mdIM2JDe-nrDp5xENqaernl2Fchpb1iXg",
+   "youtube": "https://youtu.be/yksY0sgkZUQ",
+   "deezer": "https://www.deezer.com/album/811739631"
+  },
+  "fallback": "https://lnk.to/crocus045"
+ },
+ {
+  "label": "crocus",
+  "num": "044",
+  "artist": "Amir Telem",
+  "title": "Stone",
+  "date": "2025-09-26",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/440W2KI7XtSycTispJWQxn",
+   "beatport": "https://www.beatport.com/release/stone/5314385",
+   "apple": "https://music.apple.com/us/album/1835751646",
+   "itunes": "https://music.apple.com/us/album/1835751646?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FNSMV5ZH",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus044-amir-telem-stone",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mTl1QuvRfr2g-brfZcjGp9gdlHYJmpBcE",
+   "youtube": "https://youtu.be/4pitivx3R3I",
+   "deezer": "https://www.deezer.com/album/811148721"
+  },
+  "fallback": "https://lnk.to/crocus044"
+ },
+ {
+  "label": "crocus",
+  "num": "043",
+  "artist": "QBO (UA)",
+  "title": "Through the Void",
+  "date": "2025-09-19",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7kldae8lZr9IXbGF470SsQ",
+   "beatport": "https://www.beatport.com/release/through-the-void/5260341",
+   "apple": "https://music.apple.com/us/album/1832842628",
+   "itunes": "https://music.apple.com/us/album/1832842628?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FM6L1SYY",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus043-qbo-ua-through-the-void",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n5ekAnxKBVaA_1rcNZTJM0vheh3PwXKw4",
+   "youtube": "https://youtu.be/DT3QDIwdfbM",
+   "deezer": "https://www.deezer.com/album/803853591"
+  },
+  "fallback": "https://lnk.to/crocus043"
+ },
+ {
+  "label": "crocus",
+  "num": "042",
+  "artist": "ORNICAN",
+  "title": "Follow You",
+  "date": "2025-09-12",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5Ur50DhPleW3caupAAQrlx",
+   "beatport": "https://www.beatport.com/release/follow-you/5257999",
+   "apple": "https://music.apple.com/us/album/1832707843",
+   "itunes": "https://music.apple.com/us/album/1832707843?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus042-ornican-follow-you",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_llWAXR0r17ds1QPS76ysbe1npEsbrodiA",
+   "youtube": "https://youtu.be/ETlSaP_gNZI",
+   "deezer": "https://www.deezer.com/album/803586991"
+  },
+  "fallback": "https://lnk.to/crocus042"
+ },
+ {
+  "label": "crocus",
+  "num": "041",
+  "artist": "Alex O'Neil, Uri Farre",
+  "title": "Light",
+  "date": "2025-09-05",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1mcJ2VLSJjAyqdl04gY1Gj",
+   "beatport": "https://www.beatport.com/release/light/5201258",
+   "apple": "https://music.apple.com/us/album/1829497964",
+   "itunes": "https://music.apple.com/us/album/1829497964?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FK7531R5",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus041-alex-oneill-uri-farre-light",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ky1O8cWEZiAFp94hxrM3FQH4h47YnzYH8",
+   "youtube": "https://youtu.be/a36PHudhxqc",
+   "deezer": "https://www.deezer.com/album/795477141"
+  },
+  "fallback": "https://lnk.to/crocus041"
+ },
+ {
+  "label": "crocus",
+  "num": "040",
+  "artist": "Diron",
+  "title": "Hear Your Name",
+  "date": "2025-08-29",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0rhCNMtao1wsgLlCZaEVav",
+   "beatport": "https://www.beatport.com/release/hear-your-name/5228878",
+   "apple": "https://music.apple.com/us/album/1831099302",
+   "itunes": "https://music.apple.com/us/album/1831099302?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FL4ZH571",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus040-diron-hear-your-name",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nUyUywUu7uVqN5aH8dEB4Aoh6Lx1GeJmg",
+   "youtube": "https://youtu.be/_RFFCLQuw3E",
+   "deezer": "https://www.deezer.com/album/799343411"
+  },
+  "fallback": "https://lnk.to/crocus040"
+ },
+ {
+  "label": "crocus",
+  "num": "039",
+  "artist": "Ser Piero",
+  "title": "Universe",
+  "date": "2025-08-22",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3HPmC1evDJT4qB2eB9SM3i",
+   "beatport": "https://www.beatport.com/release/universe/5212560",
+   "apple": "https://music.apple.com/us/album/1829752429",
+   "itunes": "https://music.apple.com/us/album/1829752429?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FKCR4X2X",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus039-ser-piero-universe-radio-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lpUlmWac6uF9f2sgFL88s8tvYPEvKcdRg",
+   "youtube": "https://youtu.be/gNP-o5SGi1M",
+   "deezer": "https://www.deezer.com/album/796079411"
+  },
+  "fallback": "https://lnk.to/crocus039"
+ },
+ {
+  "label": "crocus",
+  "num": "038",
+  "artist": "Hottime",
+  "title": "Light and Shadow",
+  "date": "2025-08-15",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/57fnte6KcqAxOntCEb4DnX",
+   "beatport": "https://www.beatport.com/release/light-and-shadow/5182333",
+   "apple": "https://music.apple.com/us/album/1827116268",
+   "itunes": "https://music.apple.com/us/album/1827116268?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FHRKR8LP",
+   "soundcloud": "https://soundcloud.com/crocus_label/crocus038-hottime-light-and-shadow",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mkQxtltboMmh0nCZeIVjSDA5YCRkTUDVc",
+   "youtube": "https://youtu.be/Eps__83hMbA",
+   "deezer": "https://www.deezer.com/album/789822601"
+  },
+  "fallback": "https://lnk.to/crocus038"
+ },
+ {
+  "label": "crocus",
+  "num": "037",
+  "artist": "Goktug Erkun",
+  "title": "Celestial",
+  "date": "2025-08-08",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/2JM7GVkBkStBkibQgestUZ",
+   "beatport": "https://www.beatport.com/release/celestial/5169395",
+   "apple": "https://music.apple.com/us/album/1825486425",
+   "itunes": "https://music.apple.com/us/album/1825486425?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FH36XDQ4",
+   "soundcloud": "https://soundcloud.com/crocus_label/celestial-radio-mix",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nlspe7um0SCXo2fq7lTzYnlaYMemRKooc",
+   "youtube": "https://youtu.be/IDe7TT9-EHU",
+   "deezer": "https://www.deezer.com/album/785500151"
+  },
+  "fallback": "https://lnk.to/crocus037"
+ },
+ {
+  "label": "crocus",
+  "num": "036",
+  "artist": "Geo Angelo",
+  "title": "LOUDER!",
+  "date": "2025-08-01",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/45s1S32cxFBiKXpZQH3aid",
+   "beatport": "https://www.beatport.com/release/louder/5159928",
+   "apple": "https://music.apple.com/us/album/1824219597",
+   "itunes": "https://music.apple.com/us/album/1824219597?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FGDV5WMQ",
+   "soundcloud": "https://soundcloud.com/crocus_label/geo-angelo-louder",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nJn344TtKrQ3payA-0dbzEUHmrU8m-WSU",
+   "youtube": "https://youtu.be/ZzyG2XcadOY",
+   "deezer": "https://www.deezer.com/album/782431921"
+  },
+  "fallback": "https://lnk.to/crocus036"
+ },
+ {
+  "label": "crocus",
+  "num": "035",
+  "artist": "Cimmerian",
+  "title": "System Malfuction",
+  "date": "2025-07-25",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/24uM2waEVvjUbLWmlbWCpS",
+   "beatport": "https://www.beatport.com/release/system-malfuction/5142962",
+   "apple": "https://music.apple.com/us/album/1821946195",
+   "itunes": "https://music.apple.com/us/album/1821946195?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FDYLZ2HY",
+   "soundcloud": "https://soundcloud.com/crocus_label/cimmerian-system-malfuction",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mLrqKyjsthCDLsNc4s-xFH1c_FG9vK954",
+   "youtube": "https://youtu.be/M3J6ygmY0aU",
+   "deezer": "https://www.deezer.com/album/776347931"
+  },
+  "fallback": "https://lnk.to/crocus035"
+ },
+ {
+  "label": "crocus",
+  "num": "032",
+  "artist": "Bryce Kenneth, ZERO CONTACT",
+  "title": "Eternal Sounds",
+  "date": "2025-07-18",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0zB82h0wlgXHos7CaikJoO",
+   "beatport": "https://www.beatport.com/release/eternal-sounds/5096685",
+   "apple": "https://music.apple.com/us/album/1815694556",
+   "itunes": "https://music.apple.com/us/album/1815694556?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0F9FGY55D",
+   "soundcloud": "https://soundcloud.com/crocus_label/bryce-kenneth-zero-contact",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l0DxD2QYf7zHnTOJACIcE1iL3Y2s-UWv8",
+   "youtube": "https://youtu.be/PFuzoj5hkCM",
+   "deezer": "https://www.deezer.com/album/760882671"
+  },
+  "fallback": "https://lnk.to/crocus032"
+ },
+ {
+  "label": "crocus",
+  "num": "034",
+  "artist": "Dirty Paws",
+  "title": "Heaven",
+  "date": "2025-07-11",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0B3JqLZMPV0BbOcQgCIPNE",
+   "beatport": "https://www.beatport.com/release/heaven/5133368",
+   "apple": "https://music.apple.com/us/album/1820757494",
+   "itunes": "https://music.apple.com/us/album/1820757494?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FD8SCXRC",
+   "soundcloud": "https://soundcloud.com/crocus_label/dirty-paws-heaven",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_leHcOF2DObNZA4IXEbcLcCrWCbl07LKlE",
+   "youtube": "https://youtu.be/2PXPOlTBDN4",
+   "deezer": "https://www.deezer.com/album/773341951"
+  },
+  "fallback": "https://lnk.to/crocus034"
+ },
+ {
+  "label": "crocus",
+  "num": "033",
+  "artist": "Alex O'Neill, Uri Farre",
+  "title": "Perfect Liar",
+  "date": "2025-07-04",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3Httn1fptbjon8pYBu1U7g",
+   "beatport": "https://www.beatport.com/release/perfect-liar/5126404",
+   "apple": "https://music.apple.com/us/album/1819816385",
+   "itunes": "https://music.apple.com/us/album/1819816385?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0FCPFZFQK",
+   "soundcloud": "https://soundcloud.com/crocus_label/alex-oneill-uri-farre-perfect",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m6ZDFZPi6TjmCWQLeLjgXfq1ZHApD2hzA",
+   "youtube": "https://youtu.be/DTvELhlu-HM",
+   "deezer": "https://www.deezer.com/album/772498221"
+  },
+  "fallback": "https://lnk.to/crocus033"
+ },
+ {
+  "label": "crocus",
+  "num": "031",
+  "artist": "ZERO (ofc), HypeTekk",
+  "title": "With You",
+  "date": "2025-06-27",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/36ZHe9bqDZWGvAJxcl4lVF",
+   "beatport": "https://www.beatport.com/release/with-you/5092691",
+   "apple": "https://music.apple.com/us/album/1815370939",
+   "itunes": "https://music.apple.com/us/album/1815370939?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0F97QY7K6",
+   "soundcloud": "https://soundcloud.com/crocus_label/zero-ofc-hypetekk-with-you",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k-LjwtJeM5gIZNxiZPqL4tBIlhLJj9Hgs",
+   "youtube": "https://youtu.be/w6fOnGnIsPE",
+   "deezer": "https://www.deezer.com/album/760052991"
+  },
+  "fallback": "https://lnk.to/crocus031"
+ },
+ {
+  "label": "crocus",
+  "num": "030",
+  "artist": "Vellkhan",
+  "title": "Silence Reigns",
+  "date": "2025-06-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0swR57SE3WItTUpA8BOb9E",
+   "beatport": "https://www.beatport.com/release/silence-reigns/5069543",
+   "apple": "https://music.apple.com/us/album/1812309000",
+   "itunes": "https://music.apple.com/us/album/1812309000?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0F7GN27P3",
+   "soundcloud": "https://soundcloud.com/crocus_label/vellkhan-silence-reigns",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEsuJKjojPdpPr49Jwh8q9Vyn77WCJPyg",
+   "youtube": "https://youtu.be/8ivaFvMdH7o",
+   "deezer": "https://www.deezer.com/album/752117701"
+  },
+  "fallback": "https://lnk.to/crocus030"
+ },
+ {
+  "label": "crocus",
+  "num": "029",
+  "artist": "ALEJANDRO, Healing Culture",
+  "title": "Your Soul Remembers",
+  "date": "2025-06-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/68LbC0NX55MMsJDc2ginj8",
+   "beatport": "https://www.beatport.com/release/your-soul-remembers/5079032",
+   "apple": "https://music.apple.com/us/album/1813727350",
+   "itunes": "https://music.apple.com/us/album/1813727350?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/alejandro-healing-culture-your",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOLBzMbok-ykm7VUHU5c7FsaS6A5NXQeI",
+   "youtube": "https://youtu.be/VbogMT-Xp2I",
+   "deezer": "https://www.deezer.com/album/755561681"
+  },
+  "fallback": "https://lnk.to/crocus029"
+ },
+ {
+  "label": "crocus",
+  "num": "028",
+  "artist": "Nickolas Grace",
+  "title": "Heart To Heart",
+  "date": "2025-06-06",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6mHEkNnBMIuNLA9TbMbIwQ",
+   "beatport": "https://www.beatport.com/release/heart-to-heart/5069542",
+   "apple": "https://music.apple.com/us/album/1812308764",
+   "itunes": "https://music.apple.com/us/album/1812308764?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/nickolas-grace-heart-to-heart",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mED78eNpDRUA-HeBc0iGQpoWsd4MQWd9o",
+   "youtube": "https://youtu.be/Jy6927CK_1k",
+   "deezer": "https://www.deezer.com/album/752117851"
+  },
+  "fallback": "https://lnk.to/crocus028"
+ },
+ {
+  "label": "crocus",
+  "num": "027",
+  "artist": "Santiago Cortes",
+  "title": "The Re-Launch",
+  "date": "2025-05-30",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0UztEzGE2LQtE8nbHTeAPE",
+   "beatport": "https://www.beatport.com/release/the-re-launch/5058018",
+   "apple": "https://music.apple.com/us/album/1810857035",
+   "itunes": "https://music.apple.com/us/album/1810857035?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0F6K6D176",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lni0gjGZk2AzBIRCu0f9gxBrpu8qKVmMs",
+   "youtube": "https://youtu.be/5rDAO2XTIx4",
+   "deezer": "https://www.deezer.com/album/748404091"
+  },
+  "fallback": "https://lnk.to/crocus027"
+ },
+ {
+  "label": "crocus",
+  "num": "026",
+  "artist": "bod:mod, AIEOU",
+  "title": "Empire Beneath",
+  "date": "2025-05-23",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3IH7oXXS0EwywfHFRCCBuV",
+   "beatport": "https://www.beatport.com/release/empire-beneath/5048199",
+   "soundcloud": "https://soundcloud.com/crocus_label/bod-mod-aieou-empire-beneath",
+   "deezer": "https://www.deezer.com/album/746453571"
+  },
+  "fallback": "https://lnk.to/crocus026"
+ },
+ {
+  "label": "crocus",
+  "num": "025",
+  "artist": "Nico Pusch",
+  "title": "Monsun",
+  "date": "2025-05-16",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3n0gKU1PTazH5AhH8vNtgZ",
+   "beatport": "https://www.beatport.com/release/monsun/5023248",
+   "apple": "https://music.apple.com/us/album/1806964290",
+   "itunes": "https://music.apple.com/us/album/1806964290?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/nico-pusch-monsun",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lIBpTrOGM6SGpqp7V3pP4BBKbEBKegmPc",
+   "youtube": "https://youtu.be/lQRz8K7nhJ0",
+   "deezer": "https://www.deezer.com/album/739186031"
+  },
+  "fallback": "https://lnk.to/crocus025"
+ },
+ {
+  "label": "crocus",
+  "num": "024",
+  "artist": "KayZen",
+  "title": "Anything For You",
+  "date": "2025-05-09",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7tLMM3FUM29clLwpVJOFbO",
+   "beatport": "https://www.beatport.com/release/anything-for-you/5019833",
+   "soundcloud": "https://soundcloud.com/crocus_label/kayzen-anything-for-you",
+   "youtube": "https://youtu.be/JHs-3PsWdHs",
+   "deezer": "https://www.deezer.com/album/738054531"
+  },
+  "fallback": "https://lnk.to/crocus024"
+ },
+ {
+  "label": "crocus",
+  "num": "023",
+  "artist": "KABO",
+  "title": "What Do You Feel",
+  "date": "2025-05-02",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/3mIu7xJsAkwd0RqaifpLL8",
+   "beatport": "https://www.beatport.com/release/what-do-you-feel/4995719",
+   "soundcloud": "https://soundcloud.com/crocus_label/kabo-what-do-you-feel",
+   "youtube": "https://youtu.be/lFWuZMi-KT4",
+   "deezer": "https://www.deezer.com/album/730284031"
+  },
+  "fallback": "https://lnk.to/crocus023"
+ },
+ {
+  "label": "crocus",
+  "num": "022",
+  "artist": "LEYDON, Waltry",
+  "title": "End Of Time",
+  "date": "2025-04-25",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/4FCMOI956nZXBDrz94NIuY",
+   "beatport": "https://www.beatport.com/release/end-of-time/4969568",
+   "apple": "https://music.apple.com/us/album/1800213489",
+   "itunes": "https://music.apple.com/us/album/1800213489?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DZD7779V",
+   "soundcloud": "https://soundcloud.com/crocus_label/leydon-waltry-end-of-time",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nzGntyJl4z783L9NwJqC4in2fkweh-yRY",
+   "youtube": "https://youtu.be/FO2SipaGrR8",
+   "deezer": "https://www.deezer.com/album/723286571"
+  },
+  "fallback": "https://lnk.to/crocus022"
+ },
+ {
+  "label": "crocus",
+  "num": "021",
+  "artist": "mohse",
+  "title": "Old School",
+  "date": "2025-04-18",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5p6ig2Psy0ikSss7K0DLEj",
+   "beatport": "https://www.beatport.com/release/old-school/4966443",
+   "apple": "https://music.apple.com/us/album/1799587219",
+   "itunes": "https://music.apple.com/us/album/1799587219?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DZ1D8W6D",
+   "soundcloud": "https://on.soundcloud.com/Gevra3hx2Fu5LMWk6",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mmehDeFNHghn4PMvBv7s68TtuGkuwVRxQ",
+   "youtube": "https://youtu.be/HohOQBqlQE8",
+   "deezer": "https://www.deezer.com/album/721676281"
+  },
+  "fallback": "https://lnk.to/crocus021"
+ },
+ {
+  "label": "crocus",
+  "num": "020",
+  "artist": "Lucas Limas",
+  "title": "Forget",
+  "date": "2025-04-11",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/7rbbKwAQS4ensPCTsyQ8PW",
+   "beatport": "https://www.beatport.com/release/forget/5004714",
+   "soundcloud": "https://soundcloud.com/crocus_label/lucas-limas-forget",
+   "youtube": "https://youtu.be/gNjJtPXkfFA",
+   "deezer": "https://www.deezer.com/album/733296061"
+  },
+  "fallback": "https://lnk.to/crocus020"
+ },
+ {
+  "label": "crocus",
+  "num": "019",
+  "artist": "Tonino",
+  "title": "Danny Phantom",
+  "date": "2025-04-04",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/4PXOIQ90TBi5wp6N0804F4",
+   "beatport": "https://www.beatport.com/release/danny-phantom/4943915",
+   "apple": "https://music.apple.com/us/album/1796884464",
+   "itunes": "https://music.apple.com/us/album/1796884464?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/tonino-danny-phantom",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mXi8cBkSMxUIONnJo-H5w-d8qruB3DzEs",
+   "youtube": "https://youtu.be/H4Z0jPADbZI",
+   "deezer": "https://www.deezer.com/album/715067071"
+  },
+  "fallback": "https://lnk.to/crocus019"
+ },
+ {
+  "label": "crocus",
+  "num": "018",
+  "artist": "Chris Drifter, MB Project",
+  "title": "Remember",
+  "date": "2025-03-28",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5KaJ4tsLyzJA3hou7u2zJO",
+   "beatport": "https://www.beatport.com/release/remember/4943278",
+   "apple": "https://music.apple.com/us/album/1796831855",
+   "itunes": "https://music.apple.com/us/album/1796831855?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DXFSWHNG",
+   "soundcloud": "https://soundcloud.com/crocus_label/chris-drifter-mb-project",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nEAlAhjX90-FkXoD3rkrr3FDO_tuK7YME",
+   "youtube": "https://youtu.be/2yu--3j5wxA",
+   "deezer": "https://www.deezer.com/album/714916681"
+  },
+  "fallback": "https://lnk.to/crocus018"
+ },
+ {
+  "label": "crocus",
+  "num": "017",
+  "artist": "Michelle Bench",
+  "title": "Airline",
+  "date": "2025-03-21",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/19FUGreNcfUHJPYRhP7M75",
+   "beatport": "https://www.beatport.com/release/airline/4940881",
+   "apple": "https://music.apple.com/us/album/1796397690",
+   "itunes": "https://music.apple.com/us/album/1796397690?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DX7F3TJJ",
+   "soundcloud": "https://soundcloud.com/crocus_label/michelle-bench-airline",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWBrZxJEgfa9_C3zB4lAaTysggjT4yvII",
+   "youtube": "https://youtu.be/Kn34opG49B8",
+   "deezer": "https://www.deezer.com/album/713630391"
+  },
+  "fallback": "https://lnk.to/crocus017"
+ },
+ {
+  "label": "crocus",
+  "num": "016",
+  "artist": "Dirty Paws",
+  "title": "Fallen Love",
+  "date": "2025-03-14",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0If7gW6vl5l5fR76zdH3O8",
+   "beatport": "https://www.beatport.com/release/fallen-love/4924056",
+   "apple": "https://music.apple.com/us/album/1794319365",
+   "itunes": "https://music.apple.com/us/album/1794319365?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DVZH92QF",
+   "soundcloud": "https://soundcloud.com/crocus_label/dirty-paws-fallen-love",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mzUKultUFnFV4RknmegY1CiHBFmnOJzFQ",
+   "youtube": "https://youtu.be/L6B_ADVHEyQ",
+   "deezer": "https://www.deezer.com/album/708283181"
+  },
+  "fallback": "https://lnk.to/crocus016"
+ },
+ {
+  "label": "crocus",
+  "num": "015",
+  "artist": "Marassi, Luisso",
+  "title": "Drowning",
+  "date": "2025-03-07",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5LiFa4Vpm6KZv0jalo1Hg9",
+   "beatport": "https://www.beatport.com/release/drowning/4920928",
+   "soundcloud": "https://soundcloud.com/crocus_label/marassi-luisso-drowning",
+   "youtube": "https://youtu.be/tSylyI0mCCg",
+   "deezer": "https://www.deezer.com/album/706818001"
+  },
+  "fallback": "https://lnk.to/crocus015"
+ },
+ {
+  "label": "crocus",
+  "num": "014",
+  "artist": "Dōggie",
+  "title": "Illusion",
+  "date": "2025-02-28",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1beQhlklohstPaeVI2umKY",
+   "beatport": "https://www.beatport.com/release/illusion/4895685",
+   "apple": "https://music.apple.com/us/album/1790690102",
+   "itunes": "https://music.apple.com/us/album/1790690102?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/d-ggie-illusion",
+   "youtube": "https://youtu.be/5aN38CPTy58",
+   "deezer": "https://www.deezer.com/album/698688891"
+  },
+  "fallback": "https://lnk.to/crocus014"
+ },
+ {
+  "label": "crocus",
+  "num": "013",
+  "artist": "Moon Shot, Skarny",
+  "title": "Acid Rave",
+  "date": "2025-02-21",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/6lQOccNn8kdCNFHeiYmjpF",
+   "beatport": "https://www.beatport.com/release/acid-rave/4899220",
+   "apple": "https://music.apple.com/us/album/1791211095",
+   "itunes": "https://music.apple.com/us/album/1791211095?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DTBVJ5G9",
+   "soundcloud": "https://soundcloud.com/crocus_label/moon-shot-skarny-acid-rave",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kD1bApudwKrH5vqyryV0qZYBp0r6ADuYI",
+   "youtube": "https://youtu.be/NkcQpeiIfmU",
+   "deezer": "https://www.deezer.com/album/699840091"
+  },
+  "fallback": "https://lnk.to/crocus013"
+ },
+ {
+  "label": "crocus",
+  "num": "012",
+  "artist": "Rhytmograph",
+  "title": "Nimbus",
+  "date": "2025-02-14",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0eYMbcBdxj2lJAbW95ZQBH",
+   "beatport": "https://www.beatport.com/release/nimbus/4890270",
+   "apple": "https://music.apple.com/us/album/1790066507",
+   "itunes": "https://music.apple.com/us/album/1790066507?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DSV4HJQ1",
+   "soundcloud": "https://soundcloud.com/crocus_label/rhytmograph-nimbus",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvjGHhlSvW_uh9F2uO6T-7f4VspzfpPkM",
+   "youtube": "https://youtu.be/1kzMAPrXV8M",
+   "deezer": "https://www.deezer.com/album/696861291"
+  },
+  "fallback": "https://lnk.to/crocus012"
+ },
+ {
+  "label": "crocus",
+  "num": "011",
+  "artist": "moonmixer",
+  "title": "Orion",
+  "date": "2025-02-07",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/1wGeF2Y4Lpu2nmCZkgP1aT",
+   "beatport": "https://www.beatport.com/release/orion/4827389",
+   "apple": "https://music.apple.com/us/album/1493872623",
+   "itunes": "https://music.apple.com/us/album/1493872623?app=itunes",
+   "soundcloud": "https://soundcloud.com/crocus_label/moonmixer-orion",
+   "youtube": "https://youtu.be/g4pIlIGbccA",
+   "deezer": "https://www.deezer.com/album/672904041"
+  },
+  "fallback": "https://lnk.to/crocus011"
+ },
+ {
+  "label": "crocus",
+  "num": "010",
+  "artist": "Daniele marranconi",
+  "title": "Dimension",
+  "date": "2025-01-31",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5bv8qcfJAVFyk4WGvLnXre",
+   "beatport": "https://www.beatport.com/release/dimension/4878399",
+   "soundcloud": "https://soundcloud.com/crocus_label/daniele-marranconi-dimension",
+   "youtube": "https://youtu.be/4I-ZVXczZQI",
+   "deezer": "https://www.deezer.com/album/691261601"
+  },
+  "fallback": "https://lnk.to/crocus010"
+ },
+ {
+  "label": "crocus",
+  "num": "009",
+  "artist": "Mario OP",
+  "title": "Hope",
+  "date": "2025-01-24",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5G8rK9S1t5Cn2zDZSYZf9r",
+   "beatport": "https://www.beatport.com/release/hope/4857088",
+   "apple": "https://music.apple.com/us/album/1784833917",
+   "itunes": "https://music.apple.com/us/album/1784833917?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DQ6RC61X",
+   "soundcloud": "https://soundcloud.com/crocus_label/mario-op-hope",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lMy5HXlayFZdYJpZzUyzLI5GAbRWkoQ04",
+   "youtube": "https://youtu.be/l2dxMWOt7AI",
+   "deezer": "https://www.deezer.com/album/683230141"
+  },
+  "fallback": "https://lnk.to/crocus009"
+ },
+ {
+  "label": "crocus",
+  "num": "008",
+  "artist": "Lukas Newbert",
+  "title": "Losing Control",
+  "date": "2025-01-17",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/50xs5WXVzXfRSdA90kG9gn",
+   "beatport": "https://www.beatport.com/release/losing-control/4839932",
+   "apple": "https://music.apple.com/us/album/1782322429",
+   "itunes": "https://music.apple.com/us/album/1782322429?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DP7MYM5W",
+   "soundcloud": "https://soundcloud.com/crocus_label/lukas-newbert-losing-control",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_myK5Z7G8acK2LZG9W-GR34Rdr15tspFqE",
+   "youtube": "https://youtu.be/zoWaVWOcNxo",
+   "deezer": "https://www.deezer.com/album/677138201"
+  },
+  "fallback": "https://lnk.to/crocus008"
+ },
+ {
+  "label": "crocus",
+  "num": "007",
+  "artist": "Kinree",
+  "title": "Lost Control",
+  "date": "2025-01-10",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "beatport": "https://www.beatport.com/release/lost-control/4827388",
+   "apple": "https://music.apple.com/us/album/1780548815",
+   "itunes": "https://music.apple.com/us/album/1780548815?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DNKF62Q3",
+   "soundcloud": "https://soundcloud.com/crocus_label/kinree-lost-control",
+   "youtube": "https://youtu.be/o6mFxSnkY0U",
+   "deezer": "https://www.deezer.com/album/672902761"
+  },
+  "fallback": "https://lnk.to/crocus007"
+ },
+ {
+  "label": "crocus",
+  "num": "006",
+  "artist": "NEM3SI$",
+  "title": "One Life",
+  "date": "2025-01-03",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/4V95wz8bbW0lMCXUDz0raM",
+   "beatport": "https://www.beatport.com/release/one-life/4826988",
+   "apple": "https://music.apple.com/us/album/1780531566",
+   "itunes": "https://music.apple.com/us/album/1780531566?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DNK9NTK8",
+   "soundcloud": "https://soundcloud.com/crocus_label/nem3si-one-life",
+   "youtube": "https://youtu.be/b05ESMVegMU",
+   "deezer": "https://www.deezer.com/album/672864461"
+  },
+  "fallback": "https://lnk.to/crocus006"
+ },
+ {
+  "label": "crocus",
+  "num": "005",
+  "artist": "ALEJANDRO",
+  "title": "Alive Again",
+  "date": "2024-12-27",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0v1A44NKYrvcTNMD7CBPC9",
+   "beatport": "https://www.beatport.com/release/alive-again/4828874",
+   "apple": "https://music.apple.com/us/album/1780804426",
+   "itunes": "https://music.apple.com/us/album/1780804426?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DNNG7WJ4",
+   "soundcloud": "https://soundcloud.com/crocus_label/alejandro-alive-again",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lj7uVYwzLuLKqmF9K2835JQQeRNB4fjLQ",
+   "youtube": "https://youtu.be/qw3uB_QhigU",
+   "deezer": "https://www.deezer.com/album/673382471"
+  },
+  "fallback": "https://lnk.to/crocus005"
+ },
+ {
+  "label": "crocus",
+  "num": "004",
+  "artist": "Rafael Osmo",
+  "title": "Coast",
+  "date": "2024-12-20",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/267Y3UqcYwaZ7cR1jJimc4",
+   "beatport": "https://www.beatport.com/release/coast/4824359",
+   "apple": "https://music.apple.com/us/album/1780218551",
+   "itunes": "https://music.apple.com/us/album/1780218551?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DNCZSJ16",
+   "soundcloud": "https://soundcloud.com/crocus_label/rafael-osmo-coast",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k4mrrhple-s9CtT750EFAXvzyfb8Kfd9o",
+   "youtube": "https://youtu.be/Pet6UWyTV_c",
+   "deezer": "https://www.deezer.com/album/671957721"
+  },
+  "fallback": "https://lnk.to/crocus004"
+ },
+ {
+  "label": "crocus",
+  "num": "003",
+  "artist": "Motry, Lana Scolaro",
+  "title": "Pleasure",
+  "date": "2024-12-13",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/0ocSWOIqYQyGfJrjboEeD6",
+   "beatport": "https://www.beatport.com/release/pleasure/4801527",
+   "soundcloud": "https://soundcloud.com/crocus_label/motry-lana-scolaro-pleasure",
+   "youtube": "https://youtu.be/nqtBzQwjzHk",
+   "deezer": "https://www.deezer.com/album/663996501"
+  },
+  "fallback": "https://lnk.to/crocus003"
+ },
+ {
+  "label": "crocus",
+  "num": "002",
+  "artist": "Yampolsky",
+  "title": "Ignite",
+  "date": "2024-11-29",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "beatport": "https://www.beatport.com/release/ignite/4776071",
+   "spotify": "https://open.spotify.com/album/6cLp2lQ6yEyDdYTPArynKu",
+   "apple": "https://music.apple.com/us/album/1773670978",
+   "amazon": "https://music.amazon.com/albums/B0DJZS3LL9",
+   "soundcloud": "https://soundcloud.com/crocus_label/yampolsky-ignite",
+   "deezer": "https://www.deezer.com/album/656852831",
+   "itunes": "https://music.apple.com/us/album/1773670978?app=itunes",
+   "youtube": "https://youtu.be/DbHggukU_IY"
+  },
+  "fallback": "https://lnk.to/crocus002"
+ },
+ {
+  "label": "crocus",
+  "num": "001",
+  "artist": "David Vendetta, TOLOKA, Smile (UA)",
+  "title": "On My Mind",
+  "date": "2024-11-15",
+  "upc": "",
+  "auto": false,
+  "links": {
+   "spotify": "https://open.spotify.com/album/5XjRWBGzUm009nNocdWjuU",
+   "beatport": "https://www.beatport.com/release/on-my-mind/4775892",
+   "apple": "https://music.apple.com/us/album/1773624631",
+   "itunes": "https://music.apple.com/us/album/1773624631?app=itunes",
+   "amazon": "https://music.amazon.com/albums/B0DJZ6Y59W",
+   "soundcloud": "https://soundcloud.com/crocus_label/david-vendetta-toloka-smile-ua",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mtu57ZNbhlQnC9jJFCRtpL2prFxpuL26A",
+   "youtube": "https://www.youtube.com/watch?v=51LgU80w2GQ",
+   "deezer": "https://www.deezer.com/album/656596761"
+  },
+  "fallback": "https://lnk.to/crocus001"
+ }
+]

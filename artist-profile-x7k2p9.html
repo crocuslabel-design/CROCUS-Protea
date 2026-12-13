@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Artist &amp; Release profile</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+<style>
+:root{--bg:#f6f3ee;--text:#1d1a24;--muted:#6b6676;--line:#d9d4cc;--cr:#3a2a78;--cr2:#f0b73a;--pr:#1f3d33;--pr2:#ee8478;
+ --f:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#14121a;--text:#efebe4;--muted:#9a95a6;--line:#2f2b38}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 var(--f)}
+:focus-visible{outline:3px solid var(--cr2);outline-offset:2px}
+.top{display:flex;min-height:150px;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(90deg,var(--cr) 50%,var(--pr2) 50%)}
+.top div{flex:1;display:flex;align-items:flex-end;padding:20px 24px;font-weight:800;letter-spacing:-.03em;font-size:clamp(28px,7vw,56px);line-height:1}
+.top .a{color:var(--cr2)}.top .b{color:var(--pr)}
+main{max-width:680px;margin:0 auto;padding:36px 24px 80px}
+h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.03em;line-height:1.1;margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 6px}
+.rel{display:inline-block;font-weight:700;margin:4px 0 24px;padding:4px 12px;border:1.5px solid var(--text);border-radius:999px;font-size:15px}
+form{display:grid;gap:20px}
+label,.grp{display:grid;gap:6px;font-weight:700;border:0;padding:0;margin:0}
+label small,.grp small{font-weight:400;color:var(--muted)}
+input,select,textarea{font:400 17px var(--f);padding:12px 14px;border:1.5px solid var(--line);background:transparent;color:var(--text);border-radius:6px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.radios{display:flex;gap:24px;font-weight:400}
+.radios label{display:flex;gap:8px;align-items:center;font-weight:400}
+.radios input{width:auto}
+h2{font-size:20px;margin:12px 0 -4px;letter-spacing:-.02em}
+.hp{position:absolute;left:-9999px;opacity:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+button{font:700 17px var(--f);padding:14px 26px;border-radius:999px;border:1.5px solid var(--text);background:none;color:var(--text);cursor:pointer}
+button.main{background:var(--cr);border-color:var(--cr);color:#fff}
+button:hover{background:var(--pr);border-color:var(--pr);color:#fff}
+.note{color:var(--muted);font-size:15px;margin:0}
+.ok{display:none;padding:16px 18px;border-radius:8px;border:1.5px solid var(--pr);font-weight:700}
+.err{color:#c0392b;font-weight:700;display:none}
+@media(max-width:560px){.row2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><div class="a">CROCUS</div><div class="b">Protea</div></div>
+<main>
+  <h1>Artist &amp; Release profile</h1>
+  <p class="lead">Please fill in the form so we can prepare your release. It takes about 5 minutes.</p>
+  <span class="rel" id="rel" hidden></span>
+
+  <form id="f" novalidate>
+    <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <h2>About you</h2>
+    <label>Artist name <input name="Name" required autocomplete="off"></label>
+    <label>Contact email <input name="Contact Email" type="email" required autocomplete="email"></label>
+    <div class="row2">
+      <label>First name <input name="First Name" autocomplete="given-name"></label>
+      <label>Last name <input name="Last Name" autocomplete="family-name"></label>
+    </div>
+    <label>Gender
+      <select name="Gender">
+        <option value="">Select</option><option>Male</option><option>Female</option>
+        <option>Non-binary</option><option>Other</option><option>Prefer not to say</option>
+      </select>
+    </label>
+    <label>Biography <small>A few sentences for the release page and promo.</small>
+      <textarea name="Biography" required></textarea></label>
+    <label>Address details <small>Street, city, postal code, country (needed for contracts and royalties).</small>
+      <textarea name="Address Details"></textarea></label>
+
+    <h2>Your links</h2>
+    <label>Spotify URL <input name="Spotify URL" type="url" placeholder="https://"></label>
+    <label>Apple Music URL <input name="Apple Music URL" type="url" placeholder="https://"></label>
+    <label>Beatport <input name="Beatport" type="url" placeholder="https://"></label>
+    <label>SoundCloud <input name="SoundCloud" type="url" placeholder="https://"></label>
+    <label>Instagram <input name="Instagram" placeholder="https:// or @name"></label>
+    <label>Facebook <input name="Facebook" placeholder="https://"></label>
+
+    <h2>The release</h2>
+    <label>Audio link on track <small>Private link to the track (SoundCloud, Dropbox, Google Drive, WeTransfer).</small>
+      <input name="Audio link on track" type="url" required placeholder="https://"></label>
+    <label>Publishing <small>Publisher or rights organisation, if any (e.g. GEMA, ASCAP, self-published).</small>
+      <input name="Publishing"></label>
+    <fieldset class="grp" style="border:0">
+      <legend style="font-weight:700;padding:0">Explicit content?</legend>
+      <div class="radios">
+        <label><input type="radio" name="Explicit (y/n)" value="n" checked> No</label>
+        <label><input type="radio" name="Explicit (y/n)" value="y"> Yes</label>
+      </div>
+    </fieldset>
+    <label>Lyrics <small>Leave empty for instrumental tracks.</small>
+      <textarea name="Lyrics"></textarea></label>
+    <label>Photo link <small>Link to a press photo (min. 3000 px, no text on it).</small>
+      <input name="Photo link" type="url" placeholder="https://"></label>
+
+    <p class="err" id="err">Please fill in the required fields: artist name, email, biography and audio link.</p>
+    <div class="btns">
+      <button class="main" type="button" id="send" hidden>Send to the label</button>
+      <button class="main" type="button" id="dl">Download file (.txt)</button>
+      <button type="button" id="mail">Open email</button>
+      <button type="button" id="copy">Copy text</button>
+    </div>
+    <p class="note" id="how"></p>
+    <div class="ok" id="ok"></div>
+  </form>
+</main>
+
+<script>
+/* ===== Settings ===== */
+var LABEL_EMAIL = "crocuslabel@gmail.com";
+var WEB3FORMS_KEY = "";   // optional: access key from web3forms.com. If set, the "Send to the label" button appears.
+/* ==================== */
+
+var FIELDS=["Name","Contact Email","First Name","Last Name","Gender","Biography","Address Details","Apple Music URL",
+ "Facebook","SoundCloud","Spotify URL","Beatport","Instagram","Audio link on track","Publishing","Explicit (y/n)","Lyrics","Photo link"];
+var f=document.getElementById("f");
+var rel=new URLSearchParams(location.search).get("r");
+if(rel){rel=rel.replace(/[^\w\- ]/g,"").slice(0,40);var re=document.getElementById("rel");re.textContent="Release: "+rel;re.hidden=false}
+
+function val(n){var e=f.elements[n];if(!e)return"";if(e.length&&e[0]&&e[0].type==="radio"){for(var i=0;i<e.length;i++)if(e[i].checked)return e[i].value;return""}return(e.value||"").trim()}
+function ok(){
+  var miss=["Name","Contact Email","Biography","Audio link on track"].filter(function(n){return !val(n)});
+  var em=val("Contact Email");if(em&&!/^\S+@\S+\.\S+$/.test(em))miss.push("Contact Email");
+  document.getElementById("err").style.display=miss.length?"block":"none";
+  if(miss.length){var e=f.elements[miss[0]];e&&e.focus()}
+  return !miss.length;
+}
+function build(){
+  var t=(rel?"Release: "+rel+"\n\n":"");
+  FIELDS.forEach(function(n){var v=val(n);t+=n+":"+(v.indexOf("\n")>-1?"\n"+v:" "+v)+"\n\n"});
+  return t.replace(/\s+$/,"")+"\n";
+}
+function fname(){return "Artist-Release-profile_"+(val("Name")||"artist").replace(/[^\w\-]+/g,"_").slice(0,40)+".txt"}
+function done(msg){var o=document.getElementById("ok");o.textContent=msg;o.style.display="block";o.scrollIntoView({block:"center"})}
+
+document.getElementById("dl").onclick=function(){
+  if(!ok())return;
+  var b=new Blob([build()],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download=fname();document.body.appendChild(a);a.click();a.remove();
+  done("File downloaded. Please email it to "+LABEL_EMAIL+" (or send it to us in the messenger).");
+};
+document.getElementById("mail").onclick=function(){
+  if(!ok())return;
+  var body=build();
+  var long=body.length>1500;
+  var intro=long?"Hi! My profile is too long for this email, so I am attaching the .txt file (downloaded from the form).\n\n":"";
+  location.href="mailto:"+LABEL_EMAIL+"?subject="+encodeURIComponent("Artist profile: "+val("Name")+(rel?" ("+rel+")":""))+"&body="+encodeURIComponent(long?intro:body);
+  if(long)done("Your profile is long, so please also click \"Download file\" and attach the .txt file to the email.");
+};
+document.getElementById("copy").onclick=function(){
+  if(!ok())return;
+  var t=build();
+  (navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t):Promise.reject()).then(function(){done("Copied. Paste it into an email or message to the label.")},
+   function(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done("Copied. Paste it into an email or message to the label.")}catch(e){done("Could not copy. Please use the download button.")}ta.remove()});
+};
+var sendBtn=document.getElementById("send"),how=document.getElementById("how");
+if(WEB3FORMS_KEY){
+  sendBtn.hidden=false;
+  how.textContent="Click \u201cSend to the label\u201d. If it does not work, use the download button and email us the file.";
+  sendBtn.onclick=function(){
+    if(!ok())return;
+    if(f.elements.botcheck.checked)return;
+    sendBtn.disabled=true;sendBtn.textContent="Sending\u2026";
+    var data={access_key:WEB3FORMS_KEY,subject:"Artist profile: "+val("Name")+(rel?" ("+rel+")":""),from_name:"Artist form",message:build()};
+    FIELDS.forEach(function(n){data[n]=val(n)});
+    fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)})
+     .then(function(r){return r.json()}).then(function(j){
+       if(j.success){done("Thank you! Your profile has been sent.");f.reset()}else throw 0})
+     .catch(function(){done("Sending failed. Please use \u201cDownload file\u201d and email it to "+LABEL_EMAIL+".")})
+     .then(function(){sendBtn.disabled=false;sendBtn.textContent="Send to the label"});
+  };
+}else{
+  how.textContent="When you are done, download the file and email it to "+LABEL_EMAIL+", or use \u201cOpen email\u201d.";
+}
+</script>
+</body>
+</html>
