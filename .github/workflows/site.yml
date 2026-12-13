@@ -1,0 +1,54 @@
+name: Update links and deploy site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Search links for new releases
+        run: node scripts/update-links.mjs
+      - name: Save updated releases.json
+        run: |
+          git config user.name  "links-bot"
+          git config user.email "links-bot@users.noreply.github.com"
+          git add releases.json
+          git diff --cached --quiet || (git commit -m "Update release links" && git push)
+      - name: Prepare site folder
+        run: |
+          mkdir _site
+          cp index.html releases.json _site/
+          cp artist-*.html _site/ 2>/dev/null || true
+          if [ -d covers ]; then cp -r covers _site/covers; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
