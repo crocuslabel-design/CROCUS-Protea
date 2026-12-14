@@ -1,6 +1,20 @@
 [
  {
   "label": "crocus",
+  "num": "105",
+  "artist": "BARTY B",
+  "title": "Pipe",
+  "date": "2026-12-18",
+  "upc": "5063857857451",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/pipe/7681829"
+  },
+  "cover": "covers/crocus105.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "104",
   "artist": "Alone JC",
   "title": "These Moments",
