@@ -1,6 +1,21 @@
 [
  {
   "label": "crocus",
+  "num": "106",
+  "artist": "Smile (UA), Eva Korsun",
+  "title": "Lied über Eva",
+  "date": "2026-12-25",
+  "upc": "5063857800068",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/lied-uber-eva/7624637",
+   "youtube": "https://youtu.be/QRSFHwJ8lXM"
+  },
+  "cover": "covers/crocus106.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "105",
   "artist": "BARTY B",
   "title": "Pipe",
