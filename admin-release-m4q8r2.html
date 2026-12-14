@@ -71,10 +71,12 @@ a{color:inherit}
     <label>Дата виходу <input id="date" type="date"></label>
     <label>UPC <small>Код релізу з кабінету дистриб'ютора (цифри). Якщо його немає, залиште порожнім і вставте посилання нижче.</small>
       <input id="upc" inputmode="numeric" placeholder="1234567890123"></label>
-    <label>Або посилання на реліз у Spotify чи Apple Music <small>Використовується, якщо UPC порожній.</small>
+    <label>Або посилання на реліз у Spotify <small>Використовується, якщо UPC порожній.</small>
       <input id="seed" type="url" placeholder="https://"></label>
     <label>Посилання на Beatport <small>Можна додати пізніше.</small>
       <input id="beatport" type="url" placeholder="https://www.beatport.com/release/..."></label>
+    <label>Посилання на YouTube <small>Відео або плейлист. Скрипт YouTube сам не знаходить, тож додайте його тут.</small>
+      <input id="youtube" type="url" placeholder="https://www.youtube.com/watch?v=... або https://youtu.be/..."></label>
     <label>Обкладинка <small>Квадратне зображення, зменшиться до 800 px автоматично.</small>
       <input id="cover" type="file" accept="image/jpeg,image/png,image/webp"></label>
     <button class="main" type="button" id="go">Додати реліз</button>
@@ -94,10 +96,18 @@ function nextNum(data,label){
   var m=0;data.forEach(function(r){if(r.label===label){var n=parseInt(r.num,10);if(n>m)m=n}});
   return ("00"+(m+1)).slice(-3);
 }
+function normYT(u){
+  try{var x=new URL(u);
+    if(/youtu\.be$/.test(x.hostname))return "https://youtu.be/"+x.pathname.slice(1);
+    if(/youtube\.com$/.test(x.hostname)&&x.pathname==="/watch"&&x.searchParams.get("v"))return "https://youtu.be/"+x.searchParams.get("v");
+    return u;
+  }catch(e){return u}
+}
 function buildEntry(v){
   var e={label:v.label,num:v.num,artist:v.artist,title:v.title,date:v.date,upc:v.upc||"",auto:true,links:{}};
   if(v.seed)e.seed=v.seed;
   if(v.beatport)e.links.beatport=v.beatport;
+  if(v.youtube)e.links.youtube=normYT(v.youtube);
   if(v.coverPath)e.cover=v.coverPath;
   e.fallback="";
   return e;
@@ -157,7 +167,7 @@ function coverToB64(file){
 /* ---------- main ---------- */
 $("go").onclick=function(){
   var v={label:$("label").value,num:$("num").value.trim(),artist:$("artist").value.trim(),title:$("title").value.trim(),
-    date:$("date").value,upc:$("upc").value.replace(/\D/g,""),seed:$("seed").value.trim(),beatport:$("beatport").value.trim()};
+    date:$("date").value,upc:$("upc").value.replace(/\D/g,""),seed:$("seed").value.trim(),beatport:$("beatport").value.trim(),youtube:$("youtube").value.trim()};
   var c=creds(),file=$("cover").files[0];
   if(!c.token||!c.owner||!c.repo)return show("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");
   if(!/^\d{3}$/.test(v.num))return show("Номер має бути трицифровим, наприклад 105.","bad");
@@ -195,7 +205,7 @@ $("go").onclick=function(){
   }).then(function(){
     show("Готово! "+v.label.toUpperCase()+v.num+" додано. Сайт оновиться через 1–3 хвилини (Ctrl+F5).\nПосилання на платформи скрипт шукає одразу, а далі щодня, поки вони не з'являться.\nСтан публікації: https://github.com/"+c.owner+"/"+c.repo+"/actions","ok");
     releases.unshift(buildEntry(v));updNum();
-    ["artist","title","upc","seed","beatport","cover"].forEach(function(i){$(i).value=""});
+    ["artist","title","upc","seed","beatport","youtube","cover"].forEach(function(i){$(i).value=""});
   }).catch(function(e){
     show(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad");
   }).then(function(){btn.disabled=false});
