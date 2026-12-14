@@ -35,8 +35,7 @@ jobs:
       - name: Prepare site folder
         run: |
           mkdir _site
-          cp index.html releases.json _site/
-          cp artist-*.html _site/ 2>/dev/null || true
+          cp *.html releases.json _site/
           if [ -d covers ]; then cp -r covers _site/covers; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
