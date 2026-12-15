@@ -79,6 +79,7 @@ textarea{min-height:110px}
 .send{font:700 17px var(--f);padding:14px 28px;border:0;border-radius:999px;background:var(--cr);color:#fff;cursor:pointer;justify-self:start}
 .send:hover{background:var(--pr)}
 .note{color:var(--muted);font-size:15px;margin:0}
+.hpot{position:absolute;left:-9999px;opacity:0;height:0}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
@@ -170,10 +171,12 @@ body.rel #rp{display:block}
         <select name="label"><option>CROCUS</option><option>Protea</option></select>
       </label>
       <label>Artist name <input name="artist" required></label>
+      <label>Contact email <input name="email" type="email" required autocomplete="email"></label>
+      <input class="hpot" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Link to your tracks (SoundCloud, Dropbox, Drive) <input name="link" type="url" required placeholder="https://"></label>
       <label>About you and the music <textarea name="msg"></textarea></label>
       <button class="send" type="submit">Send demo</button>
-      <p class="note">This opens your email app with the message ready to send.</p>
+      <p class="note" id="dstatus"></p>
     </form>
   </div>
 </section>
@@ -219,12 +222,29 @@ function setF(f){
 }
 document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setF(b.dataset.f)}});
 document.querySelectorAll("[data-pick]").forEach(function(h){h.addEventListener("click",function(){setF(h.dataset.pick)})});
-document.getElementById("f").addEventListener("submit",function(e){
-  e.preventDefault();
-  var d=new FormData(e.target);
-  var body="Label: "+d.get("label")+"\nArtist: "+d.get("artist")+"\nLink: "+d.get("link")+"\n\n"+d.get("msg");
-  location.href="mailto:crocuslabel@gmail.com?subject="+encodeURIComponent("Demo for "+d.get("label")+" – "+d.get("artist"))+"&body="+encodeURIComponent(body);
-});
+var DEMO_SCRIPT_URL="";   // Google Apps Script web app URL (the same one as in the artist form)
+(function(){
+  var st=document.getElementById("dstatus");
+  st.textContent=DEMO_SCRIPT_URL?"We will send a confirmation to your email.":"This opens your email app with the message ready to send.";
+  document.getElementById("f").addEventListener("submit",function(e){
+    e.preventDefault();
+    var d=new FormData(e.target);
+    if(d.get("botcheck"))return;
+    var label=d.get("label"),artist=String(d.get("artist")).trim(),email=String(d.get("email")).trim(),link=String(d.get("link")).trim(),msg=String(d.get("msg")).trim();
+    var text="Label: "+label+"\nArtist: "+artist+"\nContact Email: "+email+"\nLink: "+link+"\n\nAbout:\n"+msg+"\n";
+    var btn=e.target.querySelector("button");
+    if(DEMO_SCRIPT_URL){
+      btn.disabled=true;btn.textContent="Sending\u2026";
+      fetch(DEMO_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},
+        body:JSON.stringify({type:"demo",label:label,name:artist,email:email,text:text,botcheck:false})})
+       .then(function(){st.textContent="Thank you! Your demo has been sent. A confirmation will arrive at "+email+" within a few minutes.";e.target.reset()})
+       .catch(function(){st.textContent="Sending failed. Please email your demo to crocuslabel@gmail.com."})
+       .then(function(){btn.disabled=false;btn.textContent="Send demo"});
+    }else{
+      location.href="mailto:crocuslabel@gmail.com?subject="+encodeURIComponent("Demo for "+label+" \u2013 "+artist)+"&body="+encodeURIComponent(text);
+    }
+  });
+})();
 function route(){
   var m=/^#(crocus|protea)(\d{3})$/.exec(location.hash),rp=document.getElementById("rp");
   if(!m){

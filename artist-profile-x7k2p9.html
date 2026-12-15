@@ -19,7 +19,6 @@ body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 var(--f)
 main{max-width:680px;margin:0 auto;padding:36px 24px 80px}
 h1{font-size:clamp(28px,5vw,40px);letter-spacing:-.03em;line-height:1.1;margin:0 0 8px}
 .lead{color:var(--muted);margin:0 0 6px}
-.rel{display:inline-block;font-weight:700;margin:4px 0 24px;padding:4px 12px;border:1.5px solid var(--text);border-radius:999px;font-size:15px}
 form{display:grid;gap:20px}
 label,.grp{display:grid;gap:6px;font-weight:700;border:0;padding:0;margin:0}
 label small,.grp small{font-weight:400;color:var(--muted)}
@@ -46,7 +45,6 @@ button:hover{background:var(--pr);border-color:var(--pr);color:#fff}
 <main>
   <h1>Artist &amp; Release profile</h1>
   <p class="lead">Please fill in the form so we can prepare your release. It takes about 5 minutes.</p>
-  <span class="rel" id="rel" hidden></span>
 
   <form id="f" novalidate>
     <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -109,14 +107,13 @@ button:hover{background:var(--pr);border-color:var(--pr);color:#fff}
 <script>
 /* ===== Settings ===== */
 var LABEL_EMAIL = "crocuslabel@gmail.com";
+var APPS_SCRIPT_URL = "";   // recommended: Google Apps Script web app URL (sends the profile + .txt file to the label email)
 var WEB3FORMS_KEY = "";   // optional: access key from web3forms.com. If set, the "Send to the label" button appears.
 /* ==================== */
 
 var FIELDS=["Name","Contact Email","First Name","Last Name","Gender","Biography","Address Details","Apple Music URL",
  "Facebook","SoundCloud","Spotify URL","Beatport","Instagram","Audio link on track","Publishing","Explicit (y/n)","Lyrics","Photo link"];
 var f=document.getElementById("f");
-var rel=new URLSearchParams(location.search).get("r");
-if(rel){rel=rel.replace(/[^\w\- ]/g,"").slice(0,40);var re=document.getElementById("rel");re.textContent="Release: "+rel;re.hidden=false}
 
 function val(n){var e=f.elements[n];if(!e)return"";if(e.length&&e[0]&&e[0].type==="radio"){for(var i=0;i<e.length;i++)if(e[i].checked)return e[i].value;return""}return(e.value||"").trim()}
 function ok(){
@@ -127,7 +124,7 @@ function ok(){
   return !miss.length;
 }
 function build(){
-  var t=(rel?"Release: "+rel+"\n\n":"");
+  var t="";
   FIELDS.forEach(function(n){var v=val(n);t+=n+":"+(v.indexOf("\n")>-1?"\n"+v:" "+v)+"\n\n"});
   return t.replace(/\s+$/,"")+"\n";
 }
@@ -145,7 +142,7 @@ document.getElementById("mail").onclick=function(){
   var body=build();
   var long=body.length>1500;
   var intro=long?"Hi! My profile is too long for this email, so I am attaching the .txt file (downloaded from the form).\n\n":"";
-  location.href="mailto:"+LABEL_EMAIL+"?subject="+encodeURIComponent("Artist profile: "+val("Name")+(rel?" ("+rel+")":""))+"&body="+encodeURIComponent(long?intro:body);
+  location.href="mailto:"+LABEL_EMAIL+"?subject="+encodeURIComponent("Artist profile: "+val("Name"))+"&body="+encodeURIComponent(long?intro:body);
   if(long)done("Your profile is long, so please also click \"Download file\" and attach the .txt file to the email.");
 };
 document.getElementById("copy").onclick=function(){
@@ -155,14 +152,27 @@ document.getElementById("copy").onclick=function(){
    function(){var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done("Copied. Paste it into an email or message to the label.")}catch(e){done("Could not copy. Please use the download button.")}ta.remove()});
 };
 var sendBtn=document.getElementById("send"),how=document.getElementById("how");
-if(WEB3FORMS_KEY){
+if(APPS_SCRIPT_URL){
+  sendBtn.hidden=false;
+  how.textContent="Click \u201cSend to the label\u201d. You will get a confirmation email. If you do not, use the download button and email us the file.";
+  sendBtn.onclick=function(){
+    if(!ok())return;
+    if(f.elements.botcheck.checked)return;
+    sendBtn.disabled=true;sendBtn.textContent="Sending\u2026";
+    var payload={name:val("Name"),email:val("Contact Email"),text:build(),botcheck:false};
+    fetch(APPS_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload)})
+     .then(function(){done("Thank you! Your profile has been sent. A confirmation will arrive at "+val("Contact Email")+" within a few minutes. If it does not, please download the file and email it to "+LABEL_EMAIL+".");f.reset()})
+     .catch(function(){done("Sending failed. Please use \u201cDownload file\u201d and email it to "+LABEL_EMAIL+".")})
+     .then(function(){sendBtn.disabled=false;sendBtn.textContent="Send to the label"});
+  };
+}else if(WEB3FORMS_KEY){
   sendBtn.hidden=false;
   how.textContent="Click \u201cSend to the label\u201d. If it does not work, use the download button and email us the file.";
   sendBtn.onclick=function(){
     if(!ok())return;
     if(f.elements.botcheck.checked)return;
     sendBtn.disabled=true;sendBtn.textContent="Sending\u2026";
-    var data={access_key:WEB3FORMS_KEY,subject:"Artist profile: "+val("Name")+(rel?" ("+rel+")":""),from_name:"Artist form",message:build()};
+    var data={access_key:WEB3FORMS_KEY,subject:"Artist profile: "+val("Name"),from_name:"Artist form",message:build()};
     FIELDS.forEach(function(n){data[n]=val(n)});
     fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)})
      .then(function(r){return r.json()}).then(function(j){
