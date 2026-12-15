@@ -1,6 +1,21 @@
 [
  {
   "label": "crocus",
+  "num": "112",
+  "artist": "AP, Ali Sayadi",
+  "title": "Int Vybe",
+  "date": "2026-12-30",
+  "upc": "5063857900669",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/int-vybe/7807027",
+   "youtube": "https://youtu.be/wiTDFu4k10g"
+  },
+  "cover": "covers/crocus112.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "107",
   "artist": "HERK",
   "title": "No Stress",
