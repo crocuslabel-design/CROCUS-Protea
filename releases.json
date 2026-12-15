@@ -1,6 +1,21 @@
 [
  {
   "label": "crocus",
+  "num": "107",
+  "artist": "HERK",
+  "title": "No Stress",
+  "date": "2027-01-01",
+  "upc": "5063857858496",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/no-stress/7687119",
+   "youtube": "https://youtu.be/QRSFHwJ8lXM"
+  },
+  "cover": "covers/crocus107.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "106",
   "artist": "Smile (UA), Eva Korsun",
   "title": "Lied über Eva",
