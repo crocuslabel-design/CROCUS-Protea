@@ -222,7 +222,7 @@ function setF(f){
 }
 document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){setF(b.dataset.f)}});
 document.querySelectorAll("[data-pick]").forEach(function(h){h.addEventListener("click",function(){setF(h.dataset.pick)})});
-var DEMO_SCRIPT_URL="";   // Google Apps Script web app URL (the same one as in the artist form)
+var DEMO_SCRIPT_URL="https://script.google.com/macros/s/AKfycbypFIxf8vMUovtajRSFqF8QRDtcfgnnj9x5fmH7W39668T4NdfQ8fBqY0oGJay8MNwFxg/exec";   // Google Apps Script web app URL (the same one as in the artist form)
 (function(){
   var st=document.getElementById("dstatus");
   st.textContent=DEMO_SCRIPT_URL?"We will send a confirmation to your email.":"This opens your email app with the message ready to send.";
