@@ -79,6 +79,7 @@ textarea{min-height:110px}
 .send{font:700 17px var(--f);padding:14px 28px;border:0;border-radius:999px;background:var(--cr);color:#fff;cursor:pointer;justify-self:start}
 .send:hover{background:var(--pr)}
 .note{color:var(--muted);font-size:15px;margin:0}
+.err{color:#c0392b;font-weight:700}
 .hpot{position:absolute;left:-9999px;opacity:0;height:0}
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -166,7 +167,7 @@ body.rel #rp{display:block}
 <section id="demo" style="padding-top:0">
   <div class="wrap">
     <h2>Send us your demo</h2>
-    <form id="f">
+    <form id="f" novalidate>
       <label>Label
         <select name="label"><option>CROCUS</option><option>Protea</option></select>
       </label>
@@ -231,6 +232,13 @@ var DEMO_SCRIPT_URL="https://script.google.com/macros/s/AKfycbypFIxf8vMUovtajRSF
     var d=new FormData(e.target);
     if(d.get("botcheck"))return;
     var label=d.get("label"),artist=String(d.get("artist")).trim(),email=String(d.get("email")).trim(),link=String(d.get("link")).trim(),msg=String(d.get("msg")).trim();
+    if(link&&!/^https?:\/\//i.test(link))link="https://"+link;
+    var miss=[];
+    if(!artist)miss.push("artist name");
+    if(!/^\S+@\S+\.\S+$/.test(email))miss.push("a valid email");
+    if(!link||link.indexOf(".")<0)miss.push("a link to your tracks");
+    if(miss.length){st.className="note err";st.textContent="Please enter "+miss.join(", ")+".";return}
+    st.className="note";
     var text="Label: "+label+"\nArtist: "+artist+"\nContact Email: "+email+"\nLink: "+link+"\n\nAbout:\n"+msg+"\n";
     var btn=e.target.querySelector("button");
     if(DEMO_SCRIPT_URL){
