@@ -173,7 +173,7 @@ body.rel #rp{display:block}
       </label>
       <label>Artist name <input name="artist" required></label>
       <label>Contact email <input name="email" type="email" required autocomplete="email"></label>
-      <input class="hpot" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input class="hpot" type="checkbox" name="botcheck" value="1" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label>Link to your tracks (SoundCloud, Dropbox, Drive) <input name="link" type="url" required placeholder="https://"></label>
       <label>About you and the music <textarea name="msg"></textarea></label>
       <button class="send" type="submit">Send demo</button>
@@ -229,27 +229,31 @@ var DEMO_SCRIPT_URL="https://script.google.com/macros/s/AKfycbypFIxf8vMUovtajRSF
   st.textContent=DEMO_SCRIPT_URL?"We will send a confirmation to your email.":"This opens your email app with the message ready to send.";
   document.getElementById("f").addEventListener("submit",function(e){
     e.preventDefault();
-    var d=new FormData(e.target);
-    if(d.get("botcheck"))return;
-    var label=d.get("label"),artist=String(d.get("artist")).trim(),email=String(d.get("email")).trim(),link=String(d.get("link")).trim(),msg=String(d.get("msg")).trim();
-    if(link&&!/^https?:\/\//i.test(link))link="https://"+link;
-    var miss=[];
-    if(!artist)miss.push("artist name");
-    if(!/^\S+@\S+\.\S+$/.test(email))miss.push("a valid email");
-    if(!link||link.indexOf(".")<0)miss.push("a link to your tracks");
-    if(miss.length){st.className="note err";st.textContent="Please enter "+miss.join(", ")+".";return}
-    st.className="note";
-    var text="Label: "+label+"\nArtist: "+artist+"\nContact Email: "+email+"\nLink: "+link+"\n\nAbout:\n"+msg+"\n";
-    var btn=e.target.querySelector("button");
-    if(DEMO_SCRIPT_URL){
-      btn.disabled=true;btn.textContent="Sending\u2026";
-      fetch(DEMO_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},
-        body:JSON.stringify({type:"demo",label:label,name:artist,email:email,text:text,botcheck:false})})
-       .then(function(){st.textContent="Thank you! Your demo has been sent. A confirmation will arrive at "+email+" within a few minutes.";e.target.reset()})
-       .catch(function(){st.textContent="Sending failed. Please email your demo to crocuslabel@gmail.com."})
-       .then(function(){btn.disabled=false;btn.textContent="Send demo"});
-    }else{
-      location.href="mailto:crocuslabel@gmail.com?subject="+encodeURIComponent("Demo for "+label+" \u2013 "+artist)+"&body="+encodeURIComponent(text);
+    var form=e.target,btn=form.querySelector("button");
+    try{
+      var d=new FormData(form);
+      var label=d.get("label"),artist=String(d.get("artist")||"").trim(),email=String(d.get("email")||"").trim(),link=String(d.get("link")||"").trim(),msg=String(d.get("msg")||"").trim();
+      if(link&&!/^https?:\/\//i.test(link))link="https://"+link;
+      var miss=[];
+      if(!artist)miss.push("artist name");
+      if(!/^\S+@\S+\.\S+$/.test(email))miss.push("a valid email");
+      if(!link||link.indexOf(".")<0)miss.push("a link to your tracks");
+      if(miss.length){st.className="note err";st.textContent="Please enter "+miss.join(", ")+".";return}
+      st.className="note";
+      var text="Label: "+label+"\nArtist: "+artist+"\nContact Email: "+email+"\nLink: "+link+"\n\nAbout:\n"+msg+"\n";
+      if(DEMO_SCRIPT_URL){
+        st.textContent="Sending\u2026";btn.disabled=true;btn.textContent="Sending\u2026";
+        fetch(DEMO_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},
+          body:JSON.stringify({type:"demo",label:label,name:artist,email:email,text:text,botcheck:!!d.get("botcheck")})})
+         .then(function(){st.textContent="Thank you! Your demo has been sent. A confirmation will arrive at "+email+" within a few minutes.";form.reset()})
+         .catch(function(){st.className="note err";st.textContent="Sending failed. Please email your demo to crocuslabel@gmail.com."})
+         .then(function(){btn.disabled=false;btn.textContent="Send demo"});
+      }else{
+        location.href="mailto:crocuslabel@gmail.com?subject="+encodeURIComponent("Demo for "+label+" \u2013 "+artist)+"&body="+encodeURIComponent(text);
+      }
+    }catch(err){
+      console.error(err);btn.disabled=false;btn.textContent="Send demo";
+      st.className="note err";st.textContent="Something went wrong. Please email your demo to crocuslabel@gmail.com.";
     }
   });
 })();
