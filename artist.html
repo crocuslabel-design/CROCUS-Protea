@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Artist</title>
+<meta name="robots" id="rb" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap">
+<style>
+:root{--bg:#0f0d14;--text:#efebe4;--muted:#9a95a6;--line:#2f2b38;--cr:#3a2a78;--cr2:#f0b73a;--pr:#1f3d33;--pr2:#ee8478;
+ --f:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--f)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cr2);outline-offset:3px}
+.bar{display:flex;height:8px;padding-top:env(safe-area-inset-top,0px);box-sizing:content-box}
+.bar i{flex:1}.bar i:first-child{background:var(--cr)}.bar i:last-child{background:var(--pr2)}
+main{max-width:560px;margin:0 auto;padding:36px 22px 56px}
+.photo{width:180px;height:180px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 18px;background:var(--cr)}
+.ph{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:56px;color:var(--cr2)}
+h1{font-size:clamp(34px,8vw,48px);line-height:1;letter-spacing:-.03em;margin:0 0 8px;text-align:center;font-weight:800}
+.tags{text-align:center;color:var(--muted);font-size:15px;margin:0 0 20px}
+.bio p{margin:0 0 12px}
+h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px;font-weight:700}
+.btns{display:grid;gap:10px}
+.btns a{display:flex;justify-content:space-between;align-items:center;padding:15px 22px;border:1.5px solid var(--text);border-radius:999px;text-decoration:none;font-weight:700;transition:background .2s,color .2s,border-color .2s}
+.btns a span{font-weight:400;color:var(--muted)}
+.btns a:hover{background:var(--cr);border-color:var(--cr);color:#fff}
+.btns a:hover span{color:inherit}
+.vids{display:grid;gap:12px}
+.vids a{display:block;position:relative;text-decoration:none}
+.vids img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:10px;background:var(--line)}
+.vids a::after{content:"\25B6";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:44px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.rels{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.rels a{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.rels a span{color:var(--muted);font-size:14px;white-space:nowrap}
+.muted{color:var(--muted);text-align:center}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:0 0 40px}
+</style>
+</head>
+<body>
+<div class="bar"><i></i><i></i></div>
+<main id="app"><p class="muted">Loading&hellip;</p></main>
+<footer>&copy; CROCUS &amp; Protea</footer>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+var NAMES={instagram:"Instagram",spotify:"Spotify",apple:"Apple Music",soundcloud:"SoundCloud",youtube:"YouTube",tiktok:"TikTok",
+  facebook:"Facebook",beatport:"Beatport",deezer:"Deezer",telegram:"Telegram",x:"X",website:"Website"};
+var ORDER=["instagram","spotify","apple","soundcloud","youtube","tiktok","facebook","beatport","deezer","telegram","x","website"];
+var ARTISTS=[],RELEASES=[];
+
+function ok(u){return /^https?:\/\//i.test(u||"")}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function ytId(u){
+  try{var x=new URL(u);
+    if(/youtu\.be$/.test(x.hostname))return x.pathname.slice(1);
+    return x.searchParams.get("v")||"";
+  }catch(e){return ""}
+}
+function pageSlug(){return decodeURIComponent(location.hash.replace(/^#/,""))}
+
+function render(){
+  var app=$("app"),a=ARTISTS.filter(function(x){return x.slug===pageSlug()})[0];
+  app.innerHTML="";
+  if(!a){
+    document.title="Page not available";
+    app.appendChild(el("p","muted","This page is not available."));
+    return;
+  }
+  document.title=a.name;
+
+  if(a.photo){var im=el("img","photo");im.src=a.photo;im.alt=a.name;app.appendChild(im)}
+  else{var ph=el("div","photo ph",(a.name||"?").charAt(0).toUpperCase());app.appendChild(ph)}
+  app.appendChild(el("h1","",a.name));
+  if(a.tags&&a.tags.length)app.appendChild(el("p","tags",a.tags.join(" \u00b7 ")));
+
+  if(a.bio){
+    var bio=el("div","bio");
+    String(a.bio).split(/\n+/).forEach(function(p){if(p.trim())bio.appendChild(el("p","",p.trim()))});
+    app.appendChild(bio);
+  }
+
+  var links=a.links||{},btns=el("div","btns"),n=0;
+  ORDER.forEach(function(k){
+    if(!ok(links[k]))return;
+    var l=el("a","",NAMES[k]);l.href=links[k];l.target="_blank";l.rel="noopener";
+    l.appendChild(el("span","","Open"));btns.appendChild(l);n++;
+  });
+  (a.extra||[]).forEach(function(x){
+    if(!ok(x.url))return;
+    var l=el("a","",x.title||"Link");l.href=x.url;l.target="_blank";l.rel="noopener";
+    l.appendChild(el("span","","Open"));btns.appendChild(l);n++;
+  });
+  if(n)app.appendChild(btns);
+
+  var vids=(a.videos||[]).map(function(u){return{u:u,id:ytId(u)}}).filter(function(v){return ok(v.u)&&v.id});
+  if(vids.length){
+    app.appendChild(el("h2","","Videos"));
+    var vw=el("div","vids");
+    vids.forEach(function(v){
+      var l=el("a");l.href=v.u;l.target="_blank";l.rel="noopener";l.setAttribute("aria-label","Watch video");
+      var i=el("img");i.src="https://i.ytimg.com/vi/"+encodeURIComponent(v.id)+"/hqdefault.jpg";i.alt="";i.loading="lazy";
+      l.appendChild(i);vw.appendChild(l);
+    });
+    app.appendChild(vw);
+  }
+
+  var nm=String(a.name||"").toLowerCase();
+  var rels=RELEASES.filter(function(r){return nm&&String(r.artist).toLowerCase().indexOf(nm)>-1})
+    .sort(function(x,y){return x.date<y.date?1:-1});
+  if(rels.length){
+    app.appendChild(el("h2","","Releases"));
+    var ul=el("ul","rels");
+    rels.forEach(function(r){
+      var li=el("li"),l=el("a","",r.title);l.href="./#"+r.label+r.num;
+      l.appendChild(el("span","",(r.label==="crocus"?"CROCUS":"Protea")+r.num+" \u00b7 "+r.date));
+      li.appendChild(l);ul.appendChild(li);
+    });
+    app.appendChild(ul);
+  }
+}
+
+Promise.all([
+  fetch("artists.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():[]}).catch(function(){return[]}),
+  fetch("releases.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():[]}).catch(function(){return[]})
+]).then(function(d){ARTISTS=d[0];RELEASES=d[1];render()});
+window.addEventListener("hashchange",render);
+</script>
+</body>
+</html>

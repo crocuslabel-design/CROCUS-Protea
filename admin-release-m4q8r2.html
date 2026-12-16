@@ -69,6 +69,7 @@ h3{font-size:17px;margin:8px 0 -6px}
   <div class="tabs">
     <button type="button" id="tabAdd" class="on">Додати реліз</button>
     <button type="button" id="tabEdit">Редагувати реліз</button>
+    <button type="button" id="tabArtist">Сторінка артиста</button>
   </div>
 
   <div id="addView">
@@ -124,6 +125,34 @@ h3{font-size:17px;margin:8px 0 -6px}
         <button class="danger" type="button" id="eDel">Видалити реліз</button>
       </div>
       <div class="log" id="eLog"></div>
+    </div>
+  </div>
+
+  <div id="artistView" hidden>
+    <h2>2. Сторінка артиста</h2>
+    <p class="note">Сторінка відкрита для всіх і для пошуку Google. Редагувати її можна лише тут.</p>
+    <div class="box">
+      <label>Артист <select id="aSel"></select></label>
+    </div>
+    <div class="box" id="aForm">
+      <div class="row2">
+        <label>Імʼя / псевдонім <input id="aName" autocomplete="off"></label>
+        <label>Адреса сторінки <small>латиницею, без пробілів</small><input id="aSlug" autocomplete="off" placeholder="smile-ua"></label>
+      </div>
+      <label>Жанри <small>через кому</small><input id="aTags" autocomplete="off" placeholder="afro house, melodic techno"></label>
+      <label>Біографія <small>Кожен новий рядок стане окремим абзацом.</small><textarea id="aBio" rows="8"></textarea></label>
+      <label>Фото <small>Необов'язково, замінить поточне.</small><input id="aPhoto" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <h3>Посилання</h3>
+      <div id="aLinks" style="display:grid;gap:12px"></div>
+      <label>Додаткові посилання <small>По одному в рядку: Назва | https://посилання</small><textarea id="aExtra" rows="3"></textarea></label>
+      <label>Відео YouTube <small>По одному посиланню в рядку.</small><textarea id="aVideos" rows="3"></textarea></label>
+      <label>Посилання для артиста <small>Відкривається в пошуку Google. З'являється через 1–3 хвилини після збереження.</small><input id="aShare" readonly></label>
+      <div class="actions">
+        <button class="main" type="button" id="aSave">Зберегти</button>
+        <a id="aOpen" href="#" target="_blank" rel="noopener">Попередній перегляд</a>
+        <button class="danger" type="button" id="aDel">Видалити</button>
+      </div>
+      <div class="log" id="aLog"></div>
     </div>
   </div>
 </main>
@@ -259,11 +288,12 @@ $("go").onclick=function(){
 var P=[["spotify","Spotify"],["beatport","Beatport"],["apple","Apple Music"],["itunes","iTunes"],["amazon","Amazon Music"],
   ["soundcloud","SoundCloud"],["ytmusic","YouTube Music"],["youtube","YouTube"],["deezer","Deezer"]];
 function tab(w){
-  $("addView").hidden=w!=="add";$("editView").hidden=w!=="edit";
-  $("tabAdd").classList.toggle("on",w==="add");$("tabEdit").classList.toggle("on",w==="edit");
+  $("addView").hidden=w!=="add";$("editView").hidden=w!=="edit";$("artistView").hidden=w!=="artist";
+  $("tabAdd").classList.toggle("on",w==="add");$("tabEdit").classList.toggle("on",w==="edit");$("tabArtist").classList.toggle("on",w==="artist");
   if(w==="edit")reloadList();
+  if(w==="artist")loadArtists();
 }
-$("tabAdd").onclick=function(){tab("add")};$("tabEdit").onclick=function(){tab("edit")};
+$("tabAdd").onclick=function(){tab("add")};$("tabEdit").onclick=function(){tab("edit")};$("tabArtist").onclick=function(){tab("artist")};
 function eshow(msg,cls){var l=$("eLog");l.textContent=msg;l.className="log "+(cls||"");l.style.display="block"}
 function relName(r){return (r.label==="crocus"?"CROCUS":"Protea")+r.num+" \u00b7 "+r.artist+" \u2013 "+r.title+" \u00b7 "+r.date}
 function fillSel(keep){
@@ -365,6 +395,111 @@ $("eDel").onclick=function(){
   }).then(function(){
     eshow("Реліз видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillSel();
   }).catch(eFail).then(function(){btn.disabled=false});
+};
+
+/* ---------- artist page ---------- */
+var AP=[["instagram","Instagram"],["spotify","Spotify"],["apple","Apple Music"],["soundcloud","SoundCloud"],["youtube","YouTube"],
+  ["tiktok","TikTok"],["facebook","Facebook"],["beatport","Beatport"],["deezer","Deezer"],["telegram","Telegram"],["x","X"],["website","Website"]];
+var artists=[],slugTouched=false;
+function ashow(msg,cls){var l=$("aLog");l.textContent=msg;l.className="log "+(cls||"");l.style.display="block"}
+function slugify(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40)}
+function shareUrl(slug){return location.href.replace(/[?#].*$/,"").replace(/[^\/]*$/,"")+"artist/"+slug+"/"}
+function loadArtists(keep){
+  var c=creds();
+  var p=(c.token&&c.owner&&c.repo)
+    ?api("artists.json").then(function(r){if(r.status===404)return [];if(!r.ok)throw 0;return r.json().then(function(i){return JSON.parse(b64dec(i.content))})})
+    :Promise.reject();
+  p.catch(function(){return fetch("artists.json",{cache:"no-cache"}).then(function(x){return x.ok?x.json():[]}).catch(function(){return []})})
+   .then(function(d){artists=d;fillArtistSel(keep)});
+}
+function fillArtistSel(keep){
+  var s=$("aSel"),cur=keep||s.value;s.innerHTML="";
+  artists.forEach(function(a){var o=document.createElement("option");o.value=a.slug;o.textContent=a.name;s.appendChild(o)});
+  var n=document.createElement("option");n.value="__new__";n.textContent="+ Новий артист";s.appendChild(n);
+  s.value=Array.prototype.some.call(s.options,function(o){return o.value===cur})?cur:(artists[0]?artists[0].slug:"__new__");
+  loadArtist();
+}
+$("aSel").onchange=loadArtist;
+function curArtist(){var v=$("aSel").value;return v==="__new__"?null:artists.filter(function(a){return a.slug===v})[0]||null}
+function loadArtist(){
+  var a=curArtist()||{};
+  $("aLog").style.display="none";
+  $("aName").value=a.name||"";$("aSlug").value=a.slug||"";$("aSlug").readOnly=!!a.slug;slugTouched=!!a.slug;
+  $("aTags").value=(a.tags||[]).join(", ");$("aBio").value=a.bio||"";$("aPhoto").value="";
+  var L=$("aLinks");L.innerHTML="";
+  AP.forEach(function(x){
+    var lb=document.createElement("label"),i=document.createElement("input");
+    lb.textContent=x[1];i.type="url";i.placeholder="https://";i.setAttribute("data-k",x[0]);i.value=(a.links&&a.links[x[0]])||"";
+    lb.appendChild(i);L.appendChild(lb);
+  });
+  $("aExtra").value=(a.extra||[]).map(function(x){return (x.title||"Link")+" | "+x.url}).join("\n");
+  $("aVideos").value=(a.videos||[]).join("\n");
+  var s=a.slug||"";
+  $("aShare").value=s?shareUrl(s):"";$("aOpen").href=s?"./artist.html#"+s:"#";
+}
+$("aName").oninput=function(){if(!slugTouched&&!curArtist())$("aSlug").value=slugify($("aName").value)};
+$("aSlug").oninput=function(){slugTouched=true};
+function putJson(path,data,sha,msg){
+  var body={message:msg,content:b64enc(JSON.stringify(data,null,1)+"\n"),branch:BRANCH};
+  if(sha)body.sha=sha;
+  return api(path,{method:"PUT",body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw {status:r.status}});
+}
+function fetchArtists(){
+  return api("artists.json").then(function(r){
+    if(r.status===404)return {data:[],sha:null};
+    if(!r.ok)throw {status:r.status};
+    return r.json().then(function(i){return {data:JSON.parse(b64dec(i.content)),sha:i.sha}});
+  });
+}
+function aFail(e){ashow(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad")}
+$("aSave").onclick=function(){
+  if(!needAccessA())return;
+  var name=$("aName").value.trim(),slug=$("aSlug").value.trim(),isNew=!curArtist();
+  if(!name)return ashow("Вкажіть імʼя артиста.","bad");
+  if(!/^[a-z0-9-]{2,40}$/.test(slug))return ashow("Адреса сторінки: 2–40 символів, лише малі латинські літери, цифри й дефіс.","bad");
+  var links={};Array.prototype.forEach.call($("aLinks").querySelectorAll("input"),function(i){var v=cleanLink(i.getAttribute("data-k"),i.value);if(v)links[i.getAttribute("data-k")]=v});
+  var extra=[];$("aExtra").value.split(/\n+/).forEach(function(l){
+    l=l.trim();if(!l)return;var parts=l.split("|"),url=cleanLink("",parts.pop()),title=(parts.join("|").trim())||"Link";if(url)extra.push({title:title,url:url});
+  });
+  var videos=$("aVideos").value.split(/\n+/).map(function(l){return cleanLink("",l)}).filter(Boolean);
+  var tags=$("aTags").value.split(",").map(function(t){return t.trim()}).filter(Boolean);
+  var file=$("aPhoto").files[0],btn=$("aSave");btn.disabled=true;ashow("Зберігаю...");
+  fetchArtists().then(function(f){
+    var idx=-1;f.data.forEach(function(a,i){if(a.slug===slug)idx=i});
+    if(isNew&&idx>-1)throw new Error("Артист з такою адресою вже є.");
+    var a=idx>-1?f.data[idx]:{slug:slug,photo:""};
+    a.name=name;a.tags=tags;a.bio=$("aBio").value.trim();a.links=links;a.extra=extra;a.videos=videos;
+    var p=Promise.resolve();
+    if(file){
+      var path="covers/artist-"+slug+".jpg";
+      p=coverToB64(file).then(function(b64){
+        ashow("Завантажую фото...");
+        return api(path).then(function(r){return r.ok?r.json():null}).then(function(old){
+          var body={message:"Update photo "+slug,content:b64,branch:BRANCH};
+          if(old&&old.sha)body.sha=old.sha;
+          return api(path,{method:"PUT",body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw {status:r.status}});
+        });
+      }).then(function(){a.photo=path+"?v="+Date.now().toString(36)});
+    }
+    return p.then(function(){
+      if(idx<0)f.data.push(a);else f.data[idx]=a;
+      return putJson("artists.json",f.data,f.sha,(isNew?"Add":"Edit")+" artist "+slug);
+    }).then(function(){artists=f.data});
+  }).then(function(){
+    ashow("Збережено. Сайт оновиться через 1\u20133 хвилини (Ctrl+F5).\nПосилання для артиста: "+shareUrl(slug),"ok");
+    fillArtistSel(slug);
+  }).catch(aFail).then(function(){btn.disabled=false});
+};
+function needAccessA(){var c=creds();if(!c.token||!c.owner||!c.repo){ashow("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");return false}return true}
+$("aDel").onclick=function(){
+  var a=curArtist();if(!a||!needAccessA())return;
+  if(!window.confirm("Видалити сторінку артиста "+a.name+"?\nЦе можна скасувати лише через історію комітів на GitHub."))return;
+  var btn=$("aDel");btn.disabled=true;ashow("Видаляю...");
+  fetchArtists().then(function(f){
+    var n=f.data.length;f.data=f.data.filter(function(x){return x.slug!==a.slug});
+    if(f.data.length===n)throw new Error("Артиста не знайдено.");
+    return putJson("artists.json",f.data,f.sha,"Delete artist "+a.slug).then(function(){artists=f.data});
+  }).then(function(){ashow("Сторінку видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillArtistSel()}).catch(aFail).then(function(){btn.disabled=false});
 };
 </script>
 </body>
