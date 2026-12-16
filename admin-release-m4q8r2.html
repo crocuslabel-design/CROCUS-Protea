@@ -36,6 +36,14 @@ button:disabled{opacity:.6;cursor:wait}
 .log{white-space:pre-wrap;font-size:15px;border-left:4px solid var(--line);padding:6px 12px;display:none}
 .log.ok{border-color:var(--pr)}.log.bad{border-color:#c0392b;color:#c0392b}
 a{color:inherit}
+[hidden]{display:none!important}
+.tabs{display:flex;gap:8px;margin:28px 0 4px}
+.tabs button{padding:10px 20px;font-size:16px}
+.tabs button.on{background:var(--text);color:var(--bg)}
+button.danger{border-color:#c0392b;color:#c0392b}
+button.danger:hover:not(:disabled){background:#c0392b;border-color:#c0392b;color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+h3{font-size:17px;margin:8px 0 -6px}
 @media(max-width:560px){.row2{grid-template-columns:1fr}}
 </style>
 </head>
@@ -58,6 +66,12 @@ a{color:inherit}
     <p class="note" id="tokNote"></p>
   </div>
 
+  <div class="tabs">
+    <button type="button" id="tabAdd" class="on">Додати реліз</button>
+    <button type="button" id="tabEdit">Редагувати реліз</button>
+  </div>
+
+  <div id="addView">
   <h2>2. Новий реліз</h2>
   <form id="f" novalidate>
     <div class="row2">
@@ -80,6 +94,38 @@ a{color:inherit}
     <button class="main" type="button" id="go">Додати реліз</button>
     <div class="log" id="log"></div>
   </form>
+  </div>
+
+  <div id="editView" hidden>
+    <h2>2. Редагування релізу</h2>
+    <div class="box">
+      <label>Пошук <input id="eFilter" autocomplete="off" placeholder="Номер, артист або назва"></label>
+      <label>Реліз <select id="eSel"></select></label>
+      <button type="button" id="eReload">Оновити список з GitHub</button>
+    </div>
+    <div id="eForm" class="box" hidden>
+      <div class="row2">
+        <label>Артист(и) <input id="eArtist" autocomplete="off"></label>
+        <label>Назва <input id="eTitle" autocomplete="off"></label>
+      </div>
+      <div class="row2">
+        <label>Дата виходу <input id="eDate" type="date"></label>
+        <label>UPC <input id="eUpc" inputmode="numeric"></label>
+      </div>
+      <label class="chk"><input type="checkbox" id="eAuto"> Автоматично шукати посилання (скрипт щодня, до 21 дня після виходу)</label>
+      <h3>Посилання на платформи</h3>
+      <p class="note">Порожнє поле видаляє посилання. Додані вручну посилання скрипт не перезаписує.</p>
+      <div id="eLinks" style="display:grid;gap:12px"></div>
+      <label>Нова обкладинка <small>Необов'язково, замінить поточну.</small>
+        <input id="eCover" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <div class="actions">
+        <button class="main" type="button" id="eSave">Зберегти зміни</button>
+        <a id="eOpen" href="#" target="_blank" rel="noopener">Відкрити сторінку релізу</a>
+        <button class="danger" type="button" id="eDel">Видалити реліз</button>
+      </div>
+      <div class="log" id="eLog"></div>
+    </div>
+  </div>
 </main>
 
 <script>
@@ -207,6 +253,118 @@ $("go").onclick=function(){
   }).catch(function(e){
     show(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad");
   }).then(function(){btn.disabled=false});
+};
+
+/* ---------- editing ---------- */
+var P=[["spotify","Spotify"],["beatport","Beatport"],["apple","Apple Music"],["itunes","iTunes"],["amazon","Amazon Music"],
+  ["soundcloud","SoundCloud"],["ytmusic","YouTube Music"],["youtube","YouTube"],["deezer","Deezer"]];
+function tab(w){
+  $("addView").hidden=w!=="add";$("editView").hidden=w!=="edit";
+  $("tabAdd").classList.toggle("on",w==="add");$("tabEdit").classList.toggle("on",w==="edit");
+  if(w==="edit")reloadList();
+}
+$("tabAdd").onclick=function(){tab("add")};$("tabEdit").onclick=function(){tab("edit")};
+function eshow(msg,cls){var l=$("eLog");l.textContent=msg;l.className="log "+(cls||"");l.style.display="block"}
+function relName(r){return (r.label==="crocus"?"CROCUS":"Protea")+r.num+" \u00b7 "+r.artist+" \u2013 "+r.title+" \u00b7 "+r.date}
+function fillSel(keep){
+  var q=$("eFilter").value.toLowerCase().trim(),sel=$("eSel"),cur=keep||sel.value;
+  sel.innerHTML="";
+  releases.slice().sort(function(a,b){return a.date<b.date?1:a.date>b.date?-1:(a.num<b.num?1:-1)})
+   .filter(function(r){return !q||relName(r).toLowerCase().indexOf(q)>-1})
+   .forEach(function(r){var o=document.createElement("option");o.value=r.label+r.num;o.textContent=relName(r);sel.appendChild(o)});
+  if(cur&&Array.prototype.some.call(sel.options,function(o){return o.value===cur}))sel.value=cur;
+  loadRel();
+}
+function reloadList(keep){
+  var c=creds();
+  var p=(c.token&&c.owner&&c.repo)
+    ?api("releases.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(i){return JSON.parse(b64dec(i.content))})
+    :Promise.reject();
+  p.catch(function(){return fetch("releases.json",{cache:"no-cache"}).then(function(x){return x.json()})})
+   .then(function(d){releases=d;fillSel(keep)}).catch(function(){eshow("Не вдалося завантажити список релізів.","bad")});
+}
+$("eReload").onclick=function(){reloadList($("eSel").value)};
+$("eFilter").oninput=function(){fillSel()};
+$("eSel").onchange=loadRel;
+function curRel(){var v=$("eSel").value;return releases.filter(function(r){return r.label+r.num===v})[0]}
+function loadRel(){
+  var r=curRel(),box=$("eForm");
+  if(!r){box.hidden=true;return}
+  box.hidden=false;$("eLog").style.display="none";
+  $("eArtist").value=r.artist;$("eTitle").value=r.title;$("eDate").value=r.date;$("eUpc").value=r.upc||"";$("eAuto").checked=r.auto===true;
+  $("eCover").value="";
+  var L=$("eLinks");L.innerHTML="";
+  P.forEach(function(x){
+    var lb=document.createElement("label"),inp=document.createElement("input");
+    lb.textContent=x[1];inp.type="url";inp.placeholder="https://";inp.setAttribute("data-k",x[0]);inp.value=(r.links&&r.links[x[0]])||"";
+    lb.appendChild(inp);L.appendChild(lb);
+  });
+  $("eOpen").href="./#"+r.label+r.num;
+}
+function cleanLink(k,v){
+  v=v.trim();if(!v)return "";
+  if(!/^https?:\/\//i.test(v))v="https://"+v;
+  return k==="youtube"?normYT(v):v;
+}
+function fetchFile(){
+  return api("releases.json").then(function(r){if(!r.ok)throw {status:r.status};return r.json()}).then(function(info){
+    return {data:JSON.parse(b64dec(info.content)),sha:info.sha};
+  });
+}
+function putFile(data,sha,msg){
+  var body={message:msg,content:b64enc(JSON.stringify(data,null,1)+"\n"),sha:sha,branch:BRANCH};
+  return api("releases.json",{method:"PUT",body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw {status:r.status}});
+}
+function eFail(e){eshow(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad")}
+function needAccess(){var c=creds();if(!c.token||!c.owner||!c.repo){eshow("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");return false}return true}
+
+$("eSave").onclick=function(){
+  var key=$("eSel").value,r=curRel();
+  if(!r||!needAccess())return;
+  var artist=$("eArtist").value.trim(),title=$("eTitle").value.trim(),date=$("eDate").value;
+  if(!artist||!title)return eshow("Вкажіть артиста й назву.","bad");
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return eshow("Вкажіть дату виходу.","bad");
+  var links={};Array.prototype.forEach.call($("eLinks").querySelectorAll("input"),function(i){links[i.getAttribute("data-k")]=cleanLink(i.getAttribute("data-k"),i.value)});
+  var file=$("eCover").files[0],btn=$("eSave");btn.disabled=true;eshow("Зберігаю...");
+  fetchFile().then(function(f){
+    var idx=-1;f.data.forEach(function(x,i){if(x.label+x.num===key)idx=i});
+    if(idx<0)throw new Error("Реліз не знайдено у releases.json.");
+    var e=f.data[idx];
+    e.artist=artist;e.title=title;e.date=date;e.upc=$("eUpc").value.replace(/\D/g,"");e.auto=$("eAuto").checked;
+    e.links=e.links||{};
+    P.forEach(function(x){if(links[x[0]])e.links[x[0]]=links[x[0]];else delete e.links[x[0]]});
+    var p=Promise.resolve();
+    if(file){
+      var path="covers/"+e.label+e.num+".jpg";
+      p=coverToB64(file).then(function(b64){
+        eshow("Завантажую обкладинку...");
+        return api(path).then(function(r){return r.ok?r.json():null}).then(function(old){
+          var body={message:"Update cover "+e.label+e.num,content:b64,branch:BRANCH};
+          if(old&&old.sha)body.sha=old.sha;
+          return api(path,{method:"PUT",body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw {status:r.status}});
+        });
+      }).then(function(){e.cover=path+"?v="+Date.now().toString(36)});
+    }
+    return p.then(function(){return putFile(f.data,f.sha,"Edit "+e.label.toUpperCase()+e.num+": "+e.artist+" - "+e.title)}).then(function(){releases=f.data});
+  }).then(function(){
+    eshow("Збережено. Сайт оновиться через 1\u20133 хвилини (Ctrl+F5).\nСтан публікації: https://github.com/"+creds().owner+"/"+creds().repo+"/actions","ok");
+    fillSel(key);
+  }).catch(eFail).then(function(){btn.disabled=false});
+};
+
+$("eDel").onclick=function(){
+  var key=$("eSel").value,r=curRel();
+  if(!r||!needAccess())return;
+  if(!window.confirm("Видалити реліз "+relName(r)+" з сайту?\nЦе можна скасувати лише через історію комітів на GitHub."))return;
+  var btn=$("eDel");btn.disabled=true;eshow("Видаляю...");
+  fetchFile().then(function(f){
+    var n=f.data.length;
+    f.data=f.data.filter(function(x){return x.label+x.num!==key});
+    if(f.data.length===n)throw new Error("Реліз не знайдено у releases.json.");
+    return putFile(f.data,f.sha,"Delete "+key).then(function(){releases=f.data});
+  }).then(function(){
+    eshow("Реліз видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillSel();
+  }).catch(eFail).then(function(){btn.disabled=false});
 };
 </script>
 </body>
