@@ -1,6 +1,21 @@
 [
  {
   "label": "crocus",
+  "num": "108",
+  "artist": "Alan Michel",
+  "title": "Take Control",
+  "date": "2027-01-08",
+  "upc": "5063857900669",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/take-control/7690666",
+   "youtube": "https://youtu.be/wsBl8qVVneA"
+  },
+  "cover": "covers/crocus108.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "112",
   "artist": "AP, Ali Sayadi",
   "title": "Int Vybe",
