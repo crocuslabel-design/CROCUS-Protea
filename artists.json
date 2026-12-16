@@ -2,8 +2,12 @@
  {
   "slug": "smile-ua",
   "name": "Smile (UA)",
-  "tags": ["afro house", "melodic house", "melodic techno"],
-  "photo": "",
+  "tags": [
+   "afro house",
+   "melodic house",
+   "melodic techno"
+  ],
+  "photo": "covers/artist-smile-ua.jpg?v=mxqkz8fk",
   "bio": "Smile (UA) is a prominent Ukrainian stage DJ for the renowned Ukrainian rock band SKAI and Atlas Weekend Bukovel, one of Europe's largest music festivals.\nWith years of international touring experience, Smile has also built a solid reputation as a resident DJ and art director for numerous high-profile clubs.\nIn 2026, he expanded his global footprint by releasing two collaborative tracks with the world-famous French DJ and producer, David Vendetta.\nBeyond his performance career, he is an influential industry entrepreneur, serving as the owner and manager of the CROCUS and Protea record labels.\nAs a versatile artist, DJ Smile (UA) seamlessly blends genres, specializing in melodic techno, afro house, and commercial house.",
   "links": {
    "instagram": "https://www.instagram.com/vitalii.smile/",
@@ -14,7 +18,10 @@
    "tiktok": "https://www.tiktok.com/@vitalii.smile"
   },
   "extra": [
-   { "title": "Google Drive", "url": "https://drive.google.com/drive/folders/1ei2EVfVLOrm7iBETl-I5Z1wSn9PUWr0Z" }
+   {
+    "title": "Google Drive",
+    "url": "https://drive.google.com/drive/folders/1ei2EVfVLOrm7iBETl-I5Z1wSn9PUWr0Z"
+   }
   ],
   "videos": [
    "https://www.youtube.com/watch?v=O2HuESQfE5Q",
