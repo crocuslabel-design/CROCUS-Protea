@@ -66,6 +66,15 @@ h3{font-size:17px;margin:8px 0 -6px}
     <p class="note" id="tokNote"></p>
   </div>
 
+  <div class="box" id="runBox">
+    <b>Швидка дія</b>
+    <p class="note" style="margin:0">Запускає пошук посилань для нових релізів і публікацію сайту прямо зараз, без очікування розкладу.</p>
+    <div class="actions">
+      <button type="button" id="runNow">Перевірити посилання зараз</button>
+    </div>
+    <div class="log" id="runLog"></div>
+  </div>
+
   <div class="tabs">
     <button type="button" id="tabAdd" class="on">Додати реліз</button>
     <button type="button" id="tabEdit">Редагувати реліз</button>
@@ -187,10 +196,13 @@ function buildEntry(v){
 }
 function show(msg,cls){var l=$("log");l.textContent=msg;l.className="log "+(cls||"");l.style.display="block"}
 function creds(){return{owner:$("owner").value.trim(),repo:$("repo").value.trim(),token:$("token").value.trim()}}
+var RETRY={};
+function isConflict(e){return e&&(e.status===409||e.status===422)}
 function api(path,opt){
   var c=creds();opt=opt||{};
+  if(opt.method!=="PUT")opt.cache="no-store";
   opt.headers=Object.assign({"Accept":"application/vnd.github+json","Authorization":"Bearer "+c.token,"X-GitHub-Api-Version":"2022-11-28"},opt.headers||{});
-  return fetch("https://api.github.com/repos/"+c.owner+"/"+c.repo+"/contents/"+path+(opt.method==="PUT"?"":"?ref="+BRANCH),opt);
+  return fetch("https://api.github.com/repos/"+c.owner+"/"+c.repo+"/contents/"+path+(opt.method==="PUT"?"":"?ref="+BRANCH+"&_="+Date.now()),opt);
 }
 function explain(status){
   if(status===401)return "Токен не підходить або закінчився. Створіть новий токен.";
@@ -238,7 +250,9 @@ function coverToB64(file){
 }
 
 /* ---------- main ---------- */
-$("go").onclick=function(){
+$("go").onclick=function(ev){
+  if(ev&&ev.type==="click")RETRY.go=0;
+  var again=false;
   var v={label:$("label").value,num:$("num").value.trim(),artist:$("artist").value.trim(),title:$("title").value.trim(),
     date:$("date").value,upc:$("upc").value.replace(/\D/g,""),beatport:$("beatport").value.trim(),youtube:$("youtube").value.trim()};
   var c=creds(),file=$("cover").files[0];
@@ -280,8 +294,10 @@ $("go").onclick=function(){
     releases.unshift(buildEntry(v));updNum();
     ["artist","title","upc","beatport","youtube","cover"].forEach(function(i){$(i).value=""});
   }).catch(function(e){
+    if(isConflict(e)&&(RETRY.go||0)<2){RETRY.go=(RETRY.go||0)+1;again=true;return Promise.resolve().then(function(){return $("go").onclick()})}
+    RETRY.go=0;
     show(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad");
-  }).then(function(){btn.disabled=false});
+  }).then(function(){if(!again)btn.disabled=false});
 };
 
 /* ---------- editing ---------- */
@@ -348,7 +364,9 @@ function putFile(data,sha,msg){
 function eFail(e){eshow(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad")}
 function needAccess(){var c=creds();if(!c.token||!c.owner||!c.repo){eshow("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");return false}return true}
 
-$("eSave").onclick=function(){
+$("eSave").onclick=function(ev){
+  if(ev&&ev.type==="click")RETRY.eSave=0;
+  var again=false;
   var key=$("eSel").value,r=curRel();
   if(!r||!needAccess())return;
   var artist=$("eArtist").value.trim(),title=$("eTitle").value.trim(),date=$("eDate").value;
@@ -379,10 +397,12 @@ $("eSave").onclick=function(){
   }).then(function(){
     eshow("Збережено. Сайт оновиться через 1\u20133 хвилини (Ctrl+F5).\nСтан публікації: https://github.com/"+creds().owner+"/"+creds().repo+"/actions","ok");
     fillSel(key);
-  }).catch(eFail).then(function(){btn.disabled=false});
+  }).catch(function(e){if(isConflict(e)&&(RETRY.eSave||0)<2){RETRY.eSave=(RETRY.eSave||0)+1;again=true;return Promise.resolve().then(function(){return $("eSave").onclick()})}RETRY.eSave=0;eFail(e)}).then(function(){if(!again)btn.disabled=false});
 };
 
-$("eDel").onclick=function(){
+$("eDel").onclick=function(ev){
+  if(ev&&ev.type==="click")RETRY.eDel=0;
+  var again=false;
   var key=$("eSel").value,r=curRel();
   if(!r||!needAccess())return;
   if(!window.confirm("Видалити реліз "+relName(r)+" з сайту?\nЦе можна скасувати лише через історію комітів на GitHub."))return;
@@ -394,7 +414,7 @@ $("eDel").onclick=function(){
     return putFile(f.data,f.sha,"Delete "+key).then(function(){releases=f.data});
   }).then(function(){
     eshow("Реліз видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillSel();
-  }).catch(eFail).then(function(){btn.disabled=false});
+  }).catch(function(e){if(isConflict(e)&&(RETRY.eDel||0)<2){RETRY.eDel=(RETRY.eDel||0)+1;again=true;return Promise.resolve().then(function(){return $("eDel").onclick()})}RETRY.eDel=0;eFail(e)}).then(function(){if(!again)btn.disabled=false});
 };
 
 /* ---------- artist page ---------- */
@@ -452,7 +472,9 @@ function fetchArtists(){
   });
 }
 function aFail(e){ashow(e&&e.status?explain(e.status):(e&&e.message)||"Щось пішло не так.","bad")}
-$("aSave").onclick=function(){
+$("aSave").onclick=function(ev){
+  if(ev&&ev.type==="click")RETRY.aSave=0;
+  var again=false;
   if(!needAccessA())return;
   var name=$("aName").value.trim(),slug=$("aSlug").value.trim(),isNew=!curArtist();
   if(!name)return ashow("Вкажіть імʼя артиста.","bad");
@@ -488,10 +510,12 @@ $("aSave").onclick=function(){
   }).then(function(){
     ashow("Збережено. Сайт оновиться через 1\u20133 хвилини (Ctrl+F5).\nПосилання для артиста: "+shareUrl(slug),"ok");
     fillArtistSel(slug);
-  }).catch(aFail).then(function(){btn.disabled=false});
+  }).catch(function(e){if(isConflict(e)&&(RETRY.aSave||0)<2){RETRY.aSave=(RETRY.aSave||0)+1;again=true;return Promise.resolve().then(function(){return $("aSave").onclick()})}RETRY.aSave=0;aFail(e)}).then(function(){if(!again)btn.disabled=false});
 };
 function needAccessA(){var c=creds();if(!c.token||!c.owner||!c.repo){ashow("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");return false}return true}
-$("aDel").onclick=function(){
+$("aDel").onclick=function(ev){
+  if(ev&&ev.type==="click")RETRY.aDel=0;
+  var again=false;
   var a=curArtist();if(!a||!needAccessA())return;
   if(!window.confirm("Видалити сторінку артиста "+a.name+"?\nЦе можна скасувати лише через історію комітів на GitHub."))return;
   var btn=$("aDel");btn.disabled=true;ashow("Видаляю...");
@@ -499,7 +523,48 @@ $("aDel").onclick=function(){
     var n=f.data.length;f.data=f.data.filter(function(x){return x.slug!==a.slug});
     if(f.data.length===n)throw new Error("Артиста не знайдено.");
     return putJson("artists.json",f.data,f.sha,"Delete artist "+a.slug).then(function(){artists=f.data});
-  }).then(function(){ashow("Сторінку видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillArtistSel()}).catch(aFail).then(function(){btn.disabled=false});
+  }).then(function(){ashow("Сторінку видалено. Сайт оновиться через 1\u20133 хвилини.","ok");fillArtistSel()}).catch(function(e){if(isConflict(e)&&(RETRY.aDel||0)<2){RETRY.aDel=(RETRY.aDel||0)+1;again=true;return Promise.resolve().then(function(){return $("aDel").onclick()})}RETRY.aDel=0;aFail(e)}).then(function(){if(!again)btn.disabled=false});
+};
+
+/* ---------- run the workflow now ---------- */
+function runShow(msg,cls){var l=$("runLog");l.textContent=msg;l.className="log "+(cls||"");l.style.display="block"}
+function ghApi(path,opt){
+  var c=creds();opt=opt||{};
+  opt.headers=Object.assign({"Accept":"application/vnd.github+json","Authorization":"Bearer "+c.token,"X-GitHub-Api-Version":"2022-11-28"},opt.headers||{});
+  if(!opt.method||opt.method==="GET")opt.cache="no-store";
+  return fetch("https://api.github.com/repos/"+c.owner+"/"+c.repo+"/"+path,opt);
+}
+function pollRun(t0,n){
+  return ghApi("actions/runs?event=workflow_dispatch&branch="+BRANCH+"&per_page=1&_="+Date.now()).then(function(r){
+    if(!r.ok)throw {status:r.status};return r.json();
+  }).then(function(d){
+    var run=d.workflow_runs&&d.workflow_runs[0];
+    if(run&&Date.parse(run.created_at)>=t0-30000){
+      if(run.status==="completed"){
+        if(run.conclusion==="success")return runShow("Готово! Пошук і публікація завершені. Оновіть сайт (Ctrl+F5).\nЯкщо потрібних посилань немає, їх ще немає на платформах або їх потрібно додати вручну.","ok");
+        return runShow("Запуск завершився з помилкою. Подробиці: "+run.html_url,"bad");
+      }
+      runShow("Виконується... (зазвичай 1\u20133 хвилини)");
+    }else runShow("Запущено. Чекаю на початок...");
+    if(n>=30)return runShow("Запущено, але результат ще не відомий. Стан: https://github.com/"+creds().owner+"/"+creds().repo+"/actions","ok");
+    return new Promise(function(res){setTimeout(res,6000)}).then(function(){return pollRun(t0,n+1)});
+  });
+}
+$("runNow").onclick=function(){
+  var c=creds();
+  if(!c.token||!c.owner||!c.repo)return runShow("Спочатку вкажіть власника, репозиторій і токен (крок 1).","bad");
+  var btn=$("runNow");btn.disabled=true;runShow("Запускаю...");
+  var t0=Date.now();
+  ghApi("actions/workflows/site.yml/dispatches",{method:"POST",body:JSON.stringify({ref:BRANCH})}).then(function(r){
+    if(r.status!==204)throw {status:r.status};
+    return pollRun(t0,0);
+  }).catch(function(e){
+    var s=e&&e.status;
+    runShow(s===403||s===404?"Не вдалося запустити. Токену бракує права Actions: Read and write (GitHub \u2192 Settings \u2192 Developer settings \u2192 Fine-grained tokens \u2192 ваш токен \u2192 Edit \u2192 Repository permissions \u2192 Actions). Також перевірте власника й назву репозиторію.":
+      s===422?"GitHub не прийняв запуск (422). Перевірте, що файл .github/workflows/site.yml містить workflow_dispatch.":
+      s===401?"Токен не підходить або закінчився. Створіть новий токен.":
+      (e&&e.message)||"Щось пішло не так.","bad");
+  }).then(function(){btn.disabled=false});
 };
 </script>
 </body>
