@@ -24,7 +24,9 @@
   "auto": true,
   "links": {
    "beatport": "https://www.beatport.com/release/int-vybe/7807027",
-   "youtube": "https://youtu.be/wiTDFu4k10g"
+   "youtube": "https://youtu.be/wiTDFu4k10g",
+   "apple": "https://music.apple.com/de/album/int-vybe-extended-mix-single/6844722482",
+   "itunes": "https://geo.music.apple.com/album/int-vybe-extended-mix-single/6844722482"
   },
   "cover": "covers/crocus112.jpg",
   "fallback": ""
