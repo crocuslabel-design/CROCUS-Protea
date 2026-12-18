@@ -26,6 +26,8 @@ jobs:
           node-version: 20
       - name: Search links for new releases
         run: node scripts/update-links.mjs
+        env:
+          ODESLI_API_KEY: ${{ secrets.ODESLI_API_KEY }}
       - name: Save updated releases.json
         run: |
           git config user.name  "links-bot"
