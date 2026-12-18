@@ -72,7 +72,9 @@
   "links": {
    "beatport": "https://www.beatport.com/release/pipe/7681829",
    "youtube": "https://youtu.be/WjP4MCGK7sY",
-   "deezer": "https://www.deezer.com/album/1138066261"
+   "deezer": "https://www.deezer.com/album/1138066261",
+   "apple": "https://music.apple.com/us/album/6830385187",
+   "itunes": "https://music.apple.com/us/album/6830385187?app=itunes"
   },
   "cover": "covers/crocus105.jpg",
   "fallback": ""
