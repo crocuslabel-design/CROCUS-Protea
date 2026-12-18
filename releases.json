@@ -1,6 +1,20 @@
 [
  {
   "label": "crocus",
+  "num": "109",
+  "artist": "Olga Black",
+  "title": "Summer",
+  "date": "2027-01-15",
+  "upc": "5063857870986",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/summer/7725146"
+  },
+  "cover": "covers/crocus109.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "108",
   "artist": "Alan Michel",
   "title": "Take Control",
