@@ -72,9 +72,11 @@
   "links": {
    "beatport": "https://www.beatport.com/release/pipe/7681829",
    "youtube": "https://youtu.be/WjP4MCGK7sY",
-   "deezer": "https://www.deezer.com/album/1138066261",
-   "apple": "https://music.apple.com/us/album/6830385187",
-   "itunes": "https://music.apple.com/us/album/6830385187?app=itunes"
+   "apple": "https://geo.music.apple.com/vu/album/pipe-single/6830385187?l=en-US",
+   "itunes": "https://geo.music.apple.com/vu/album/pipe-single/6830385187?l=en-US",
+   "spotify": "https://open.spotify.com/album/7joFwyYIdq8hQfZW64vICd",
+   "soundcloud": "https://soundcloud.com/barty-b/pipe",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mYBQmbmSTB_y6xauv7IumI2IVUcqFYlYE"
   },
   "cover": "covers/crocus105.jpg",
   "fallback": ""
