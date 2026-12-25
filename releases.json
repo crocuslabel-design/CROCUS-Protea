@@ -71,7 +71,10 @@
   "auto": true,
   "links": {
    "beatport": "https://www.beatport.com/release/lied-uber-eva/7624637",
-   "youtube": "https://youtu.be/QRSFHwJ8lXM"
+   "youtube": "https://youtu.be/QRSFHwJ8lXM",
+   "apple": "https://music.apple.com/us/album/6826845865",
+   "itunes": "https://music.apple.com/us/album/6826845865?app=itunes",
+   "deezer": "https://www.deezer.com/album/1130363941"
   },
   "cover": "covers/crocus106.jpg",
   "fallback": ""
