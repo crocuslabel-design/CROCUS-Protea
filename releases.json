@@ -74,7 +74,10 @@
    "youtube": "https://youtu.be/QRSFHwJ8lXM",
    "apple": "https://music.apple.com/us/album/6826845865",
    "itunes": "https://music.apple.com/us/album/6826845865?app=itunes",
-   "deezer": "https://www.deezer.com/album/1130363941"
+   "deezer": "https://www.deezer.com/album/1130363941",
+   "spotify": "https://open.spotify.com/album/24ASOotUtvRJBoiGJTUj4b",
+   "soundcloud": "https://soundcloud.com/smileua/lied-ueber-eva",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n3NiptXIq_CqDLbbTuCT-MeLYC32F_KS0"
   },
   "cover": "covers/crocus106.jpg",
   "fallback": ""
