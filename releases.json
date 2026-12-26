@@ -1,6 +1,20 @@
 [
  {
   "label": "crocus",
+  "num": "110",
+  "artist": "Gelaude",
+  "title": "Juice",
+  "date": "2027-01-22",
+  "upc": "5063857896870",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/juice/7799342"
+  },
+  "cover": "covers/crocus110.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "109",
   "artist": "Olga Black",
   "title": "Summer",
