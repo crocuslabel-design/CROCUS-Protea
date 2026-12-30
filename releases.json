@@ -41,7 +41,8 @@
    "beatport": "https://www.beatport.com/release/take-control/7690666",
    "youtube": "https://youtu.be/wsBl8qVVneA",
    "apple": "https://music.apple.com/us/album/6844722282",
-   "itunes": "https://music.apple.com/us/album/6844722282?app=itunes"
+   "itunes": "https://music.apple.com/us/album/6844722282?app=itunes",
+   "deezer": "https://www.deezer.com/album/1165241032"
   },
   "cover": "covers/crocus108.jpg",
   "fallback": ""
@@ -53,14 +54,15 @@
   "title": "Int Vybe",
   "date": "2026-12-30",
   "upc": "5063857900669",
-  "auto": true,
+  "auto": false,
   "links": {
    "beatport": "https://www.beatport.com/release/int-vybe/7807027",
    "youtube": "https://youtu.be/wiTDFu4k10g",
    "apple": "https://music.apple.com/de/album/int-vybe-extended-mix-single/6844722482",
    "itunes": "https://geo.music.apple.com/album/int-vybe-extended-mix-single/6844722482",
    "spotify": "https://open.spotify.com/album/4Kekum0oxqPz1ZVC9qBFQN",
-   "soundcloud": "https://soundcloud.com/ap33244/int-vybe"
+   "soundcloud": "https://soundcloud.com/ap33244/int-vybe",
+   "deezer": "https://www.deezer.com/album/1165241032"
   },
   "cover": "covers/crocus112.jpg",
   "fallback": ""
