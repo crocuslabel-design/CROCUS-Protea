@@ -62,7 +62,8 @@
    "itunes": "https://geo.music.apple.com/album/int-vybe-extended-mix-single/6844722482",
    "spotify": "https://open.spotify.com/album/4Kekum0oxqPz1ZVC9qBFQN",
    "soundcloud": "https://soundcloud.com/ap33244/int-vybe",
-   "deezer": "https://www.deezer.com/album/1165241032"
+   "deezer": "https://www.deezer.com/album/1165241032",
+   "ytmusic": "https://l.meta.ai/?u=https%3A%2F%2Fmusic.youtube.com%2Fwatch%3Fv%3DqMH2dBZ6MTQ&h=AUB4iLxR2C-keSjFFbHF37mwWiLiRmVURPpslmMxDNSiIzwIThqvSZ6FJ6XtPJ1sKpXRj--rF4kBjvLF_5PQ_YOQYrPSsoPX-Yo6YtEubz3UvGM_zK7k9TM3g62gdkvmXhQcLg"
   },
   "cover": "covers/crocus112.jpg",
   "fallback": ""
