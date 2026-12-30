@@ -39,7 +39,9 @@
   "auto": true,
   "links": {
    "beatport": "https://www.beatport.com/release/take-control/7690666",
-   "youtube": "https://youtu.be/wsBl8qVVneA"
+   "youtube": "https://youtu.be/wsBl8qVVneA",
+   "apple": "https://music.apple.com/us/album/6844722282",
+   "itunes": "https://music.apple.com/us/album/6844722282?app=itunes"
   },
   "cover": "covers/crocus108.jpg",
   "fallback": ""
