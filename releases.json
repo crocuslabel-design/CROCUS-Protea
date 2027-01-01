@@ -75,7 +75,7 @@
   "title": "No Stress",
   "date": "2027-01-01",
   "upc": "5063857858496",
-  "auto": true,
+  "auto": false,
   "links": {
    "beatport": "https://www.beatport.com/release/no-stress/7687119",
    "youtube": "https://youtu.be/QRSFHwJ8lXM",
