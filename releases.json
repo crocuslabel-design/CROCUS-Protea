@@ -1,6 +1,21 @@
 [
  {
   "label": "crocus",
+  "num": "113",
+  "artist": "11.11, GAME ONN",
+  "title": "Talegada",
+  "date": "2027-01-29",
+  "upc": "5063857920117",
+  "auto": true,
+  "links": {
+   "beatport": "https://www.beatport.com/release/talegada/7853116",
+   "youtube": "https://youtu.be/tOlUxBtTuy8"
+  },
+  "cover": "covers/crocus113.jpg",
+  "fallback": ""
+ },
+ {
+  "label": "crocus",
   "num": "110",
   "artist": "Gelaude",
   "title": "Juice",
