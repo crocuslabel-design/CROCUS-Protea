@@ -81,7 +81,10 @@
    "youtube": "https://youtu.be/QRSFHwJ8lXM",
    "apple": "https://music.apple.com/us/album/6831066614",
    "itunes": "https://music.apple.com/us/album/6831066614?app=itunes",
-   "deezer": "https://www.deezer.com/album/1139258901"
+   "deezer": "https://www.deezer.com/album/1139258901",
+   "spotify": "https://open.spotify.com/album/1mFRPw9N0psIpbfqtGY6tR",
+   "soundcloud": "https://soundcloud.com/herkmusic/no-stress",
+   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kQKGd3hACCbfcS7Tf88a47teIRSUHQK3c"
   },
   "cover": "covers/crocus107.jpg",
   "fallback": ""
